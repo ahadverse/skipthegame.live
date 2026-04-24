@@ -1,6 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
 html {
   scroll-behavior: smooth;
 }
@@ -89,12 +90,11 @@ html {
   .United {
     padding: 0px;
   }
-
 }
-.profile  .ant-upload-list-item-container{
-margin: auto !important;
+.profile .ant-upload-list-item-container {
+  margin: auto !important;
 }
-.ahad{
+.ahad {
   background: red !important;
 }
 
@@ -114,7 +114,7 @@ th {
   background-color: #025a83;
 }
 .scroll-to-top {
-  background: #05BAF1 !important;
+  background: #05baf1 !important;
   color: white !important;
   box-shadow: none !important;
   border-radius: 50% !important;
@@ -125,6 +125,4 @@ th {
   fill: #fff !important;
   margin: auto;
   width: 22px !important;
-
-
 }
