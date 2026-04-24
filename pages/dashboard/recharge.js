@@ -20,10 +20,10 @@ const Dashboards = () => {
     //if (session?.user?.id) {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/deposit/get/${session?.user?.id}`,
+        `https://skipthegame-live-backend.vercel.app/api/deposit/get/${session?.user?.id}`,
         {
           method: "GET",
-        }
+        },
       );
       if (response?.code == 404) {
         setRechargeHistory([]);
@@ -48,85 +48,85 @@ const Dashboards = () => {
   }, [session?.user?.email]);
 
   return (
-    <div className="bg-gray-100">
+    <div className='bg-gray-100'>
       <Head>
         <title>My Recharge</title>
       </Head>
       <Header />
-      <div className="bg-white  m-1 sm:m-5">
-        <div className="p-2 flex justify-between">
+      <div className='bg-white  m-1 sm:m-5'>
+        <div className='p-2 flex justify-between'>
           <div>
-            <button className="btn bg-white text-info btn-info hover:text-white">
+            <button className='btn bg-white text-info btn-info hover:text-white'>
               Credits : {session?.user?.credit?.toFixed(2)}
             </button>
           </div>
-          <p className="text-lg sm:text-3xl text-black">
+          <p className='text-lg sm:text-3xl text-black'>
             {session?.user?.email}
           </p>
         </div>
-        <div className="m-0 sm:m-10">
-          <div className="bg-black text-white my-5 p-2 flex justify-between rounded  shadow-lg shadow-blue-500/50">
+        <div className='m-0 sm:m-10'>
+          <div className='bg-black text-white my-5 p-2 flex justify-between rounded  shadow-lg shadow-blue-500/50'>
             <span>
               <Link
                 href={"/dashboard/profile"}
-                className="hover:text-blue-400 hover:underline"
+                className='hover:text-blue-400 hover:underline'
               >
                 My Profile
               </Link>
               <Link
                 href={"/dashboard/recharge"}
-                className="ml-5 hover:text-blue-400 hover:underline"
+                className='ml-5 hover:text-blue-400 hover:underline'
               >
                 My Recharge
               </Link>
             </span>
             <Link
-              className="text-sm sm:text-xl p-1 bg-red-600 font-bold text-white"
+              className='text-sm sm:text-xl p-1 bg-red-600 font-bold text-white'
               href={`/recharge-credits`}
             >
               Buy Credit
             </Link>
           </div>
           {loading ? (
-            <button className="btn w-full m-auto  bg-transparent  text-red-400 btn-wide border-0 loading">
+            <button className='btn w-full m-auto  bg-transparent  text-red-400 btn-wide border-0 loading'>
               loading....
             </button>
           ) : (
             <>
               {" "}
               {rechargeHistory?.length == 0 ? (
-                <p className="text-3xl text-center ">No Data Found</p>
+                <p className='text-3xl text-center '>No Data Found</p>
               ) : (
-                <div className="overflow-x-auto text-black ">
-                  <table className="table table-compact w-full">
+                <div className='overflow-x-auto text-black '>
+                  <table className='table table-compact w-full'>
                     <thead>
                       <tr>
-                        <th className="bg-black text-white"></th>
-                        <th className="bg-black text-white">Date</th>
-                        <th className="bg-black text-white">Provider</th>
-                        <th className="bg-black text-white">Status</th>
-                        <th className="bg-black text-white">Amount</th>
-                        <th className="bg-black text-white">TRX</th>
+                        <th className='bg-black text-white'></th>
+                        <th className='bg-black text-white'>Date</th>
+                        <th className='bg-black text-white'>Provider</th>
+                        <th className='bg-black text-white'>Status</th>
+                        <th className='bg-black text-white'>Amount</th>
+                        <th className='bg-black text-white'>TRX</th>
                         {/* <th className="w-2/12 bg-black text-white">Action</th> */}
                       </tr>
                     </thead>
                     <tbody>
                       {rechargeHistory?.map((a, index) => (
                         <tr>
-                          <th className="bg-white">{index + 1}</th>
-                          <td className="bg-white">
+                          <th className='bg-white'>{index + 1}</th>
+                          <td className='bg-white'>
                             {new Date(a?.createdAt).toDateString()}
                           </td>
-                          <td className="bg-white">{a?.provider}</td>
-                          <td className="text-center bg-white">
-                            <p className="bg-red-400 w-full sm:w-6/12 rounded text-white">
+                          <td className='bg-white'>{a?.provider}</td>
+                          <td className='text-center bg-white'>
+                            <p className='bg-red-400 w-full sm:w-6/12 rounded text-white'>
                               {a?.status == "pending" ? "Pending" : "Success"}
                             </p>
                           </td>
-                          <td className="font-bold text-red-600 bg-white">
+                          <td className='font-bold text-red-600 bg-white'>
                             ${a?.amount}
                           </td>
-                          <td className="bg-white">{a?.trxid}</td>
+                          <td className='bg-white'>{a?.trxid}</td>
 
                           {/* <td className="flex justify-between">
                           {" "}

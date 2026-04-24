@@ -45,7 +45,7 @@ const Reposts = () => {
     const data = { subject, isRead, reporterId, reportDesc, postId, posterId };
 
     await axios
-      .post("https://skipthegames-backend.vercel.app/api/reports", data, {
+      .post("https://skipthegame-live-backend.vercel.app/api/reports", data, {
         headers: {
           "content-type": "application/json",
         },
@@ -62,7 +62,7 @@ const Reposts = () => {
           }).then(
             setTimeout(() => {
               router.reload(window.location.pathname);
-            }, 2000)
+            }, 2000),
           );
         }
         router.reload(window.location.pathname);
@@ -70,22 +70,22 @@ const Reposts = () => {
   };
 
   return (
-    <div className="bg-gray-100">
+    <div className='bg-gray-100'>
       <Head>
         <title>Report</title>
-        <link rel="icon" href="/logo.png" />
+        <link rel='icon' href='/logo.png' />
       </Head>
       <Header />
 
-      <div className="mt-5">
+      <div className='mt-5'>
         <div className={style.reportContainer}>
-          <div className="w-full flex items-center justify-between">
-            <label className="w-full mr-1 text-black">
+          <div className='w-full flex items-center justify-between'>
+            <label className='w-full mr-1 text-black'>
               Subject : <br />
               <input
-                type="text"
-                placeholder="Subject"
-                className="input bg-gray-100 input-bordered input-accent w-full"
+                type='text'
+                placeholder='Subject'
+                className='input bg-gray-100 input-bordered input-accent w-full'
                 onChange={(e) =>
                   dispatch({ type: "subject", payload: e.target.value })
                 }
@@ -94,12 +94,12 @@ const Reposts = () => {
           </div>
           <br />
           <div>
-            <label className="text-black">
+            <label className='text-black'>
               Write in details : <br />
               <textarea
-                className="textarea textarea-accent bg-gray-100 w-full h-full"
+                className='textarea textarea-accent bg-gray-100 w-full h-full'
                 style={{ height: "190px" }}
-                placeholder="Write your report"
+                placeholder='Write your report'
                 onChange={(e) =>
                   dispatch({ type: "reportDesc", payload: e.target.value })
                 }
@@ -108,7 +108,7 @@ const Reposts = () => {
           </div>
           <button
             onClick={() => handleReport()}
-            className="btn btn-outline bg-green-400  text-white hover:bg-red-400 hover:text-white"
+            className='btn btn-outline bg-green-400  text-white hover:bg-red-400 hover:text-white'
           >
             Button
           </button>

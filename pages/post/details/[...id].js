@@ -73,7 +73,7 @@ const Details = () => {
               <div>
                 <div className={style.postMenu}>
                   <Link
-                    href='https://skipthegames.live/user/post'
+                    href='/user/post'
                     className='post-profile__btn flex items-center flex-shrink-0 p-l-5 p-r-10'
                   >
                     <div className='icon d-inline-flex align-items-center justify-content-center m-r-5'>
@@ -207,7 +207,7 @@ const Details = () => {
                   <div></div>
 
                   <Link
-                    href={`https://skipthegames.live/reports/${id?.[1]}__${postDetails?.owner?.[0]?._id}`}
+                    href={`/reports/${id?.[1]}__${postDetails?.owner?.[0]?._id}`}
                   >
                     <button className='flex items-center justify-center bg-red-500 text-white px-2 font-bold border rounded'>
                       <ImBlocked className='text-xl mr-2 cursor-pointer' />{" "}

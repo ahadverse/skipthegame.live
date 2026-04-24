@@ -18,10 +18,10 @@ const Details = () => {
   async function posts(id) {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/products/${id}`,
+        `https://skipthegame-live-backend.vercel.app/api/products/${id}`,
         {
           method: "GET",
-        }
+        },
       );
 
       const newPost = response.data.data.product?.[0];
@@ -40,19 +40,19 @@ const Details = () => {
   }, [router?.query]);
 
   return (
-    <div className="bg-white">
+    <div className='bg-white'>
       <Head>
         <title>{post?.name == undefined ? "loading" : `${post?.name}`}</title>
-        <link rel="icon" href="/favicon.ico" />
+        <link rel='icon' href='/favicon.ico' />
       </Head>
       <Header></Header>
       {loading ? (
-        <div className="btn  bg-transparent border-0 loading flex m-auto">
+        <div className='btn  bg-transparent border-0 loading flex m-auto'>
           loading
         </div>
       ) : (
-        <div className="m-10">
-          <h1 className="text-lg text-black font-bold sm:text-2xl">
+        <div className='m-10'>
+          <h1 className='text-lg text-black font-bold sm:text-2xl'>
             {post?.name}
           </h1>
 
@@ -66,12 +66,12 @@ const Details = () => {
               }}
             ></div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className='grid grid-cols-1 sm:grid-cols-2 gap-4'>
               <Image.PreviewGroup
                 preview={{
                   onChange: (current, prev) =>
                     console.log(
-                      `current index: ${current}, prev index: ${prev}`
+                      `current index: ${current}, prev index: ${prev}`,
                     ),
                 }}
               >
@@ -120,20 +120,21 @@ const Details = () => {
             </div>
           </div>
           <div>
-            <ul className="m-10 text-black">
-              <li className="list-disc">
-                age : <span className="text-red-600">{post?.age}</span>
+            <ul className='m-10 text-black'>
+              <li className='list-disc'>
+                age : <span className='text-red-600'>{post?.age}</span>
               </li>
-              <li className="list-disc">
-                Mobile : <span className="text-red-600">{post?.phone}</span>{" "}
+              <li className='list-disc'>
+                Mobile :{" "}
+                <span className='text-red-600'>{post?.phone}</span>{" "}
               </li>
-              <li className="list-disc">
-                Email : <span className="text-red-600">{post?.email}</span>
+              <li className='list-disc'>
+                Email : <span className='text-red-600'>{post?.email}</span>
               </li>
             </ul>
           </div>
           <Link
-            className="p-2 bg-red-600 text-white"
+            className='p-2 bg-red-600 text-white'
             href={`/my-post/update/${id}`}
           >
             Edit This post

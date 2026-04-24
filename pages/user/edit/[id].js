@@ -57,7 +57,7 @@ const Edit = () => {
     setPreviewImage(file.url || file.preview);
     setPreviewOpen(true);
     setPreviewTitle(
-      file.name || file.url.substring(file.url.lastIndexOf("/") + 1)
+      file.name || file.url.substring(file.url.lastIndexOf("/") + 1),
     );
   };
   const handleChange = ({ fileList: newFileList }) => setFileList(newFileList);
@@ -65,7 +65,7 @@ const Edit = () => {
   async function getUser(users) {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/users/${users._id}`
+        `https://skipthegame-live-backend.vercel.app/api/users/${users._id}`,
       );
       const data = response.data.data.user;
       setLoading(false);
@@ -100,11 +100,11 @@ const Edit = () => {
       formData.append("images", fileList[0].originFileObj);
 
       await fetch(
-        "https://skipthegames-backend.vercel.app/api/image/upload-file",
+        "https://skipthegame-live-backend.vercel.app/api/image/upload-file",
         {
           method: "POST",
           body: formData,
-        }
+        },
       )
         .then((res) => res.json())
         .then((data) => (datas.avater = data.payload.url));
@@ -112,9 +112,9 @@ const Edit = () => {
 
     await axios
       .patch(
-        `https://skipthegames-backend.vercel.app/api/users/${state.userData._id}`,
+        `https://skipthegame-live-backend.vercel.app/api/users/${state.userData._id}`,
         datas,
-        options
+        options,
       )
       .then((res) => {
         setUpdateLoding(false);
@@ -151,9 +151,9 @@ const Edit = () => {
 
     await axios
       .patch(
-        `https://skipthegames-backend.vercel.app/api/users/password/${state.userData._id}`,
+        `https://skipthegame-live-backend.vercel.app/api/users/password/${state.userData._id}`,
         data,
-        options
+        options,
       )
       .then((res) => {
         setPassLoading(true);
@@ -171,7 +171,7 @@ const Edit = () => {
               newConPass: "",
               newPass: "",
               passError: "",
-            })
+            }),
           );
         }
       })
@@ -206,15 +206,15 @@ const Edit = () => {
   return (
     <div className={style.container}>
       {loading ? (
-        <button className="btn loading bg-transparent lowercase border-0 m-auto w-full">
+        <button className='btn loading bg-transparent lowercase border-0 m-auto w-full'>
           loading
         </button>
       ) : (
         <>
-          <div className="profile">
+          <div className='profile'>
             <Upload
               action={false}
-              listType="picture-card"
+              listType='picture-card'
               fileList={fileList}
               onPreview={handlePreview}
               onChange={handleChange}
@@ -228,7 +228,7 @@ const Edit = () => {
               onCancel={handleCancel}
             >
               <img
-                alt="example"
+                alt='example'
                 style={{
                   width: "100%",
                 }}
@@ -248,7 +248,7 @@ const Edit = () => {
                     payload: e.target.value,
                   })
                 }
-                type="text"
+                type='text'
                 placeholder={state.userData?.firstName}
                 className={`${style.editableInputs} , bg-gray-50  input-bordered input-warning w-full `}
               />
@@ -263,7 +263,7 @@ const Edit = () => {
                     payload: e.target.value,
                   })
                 }
-                type="text"
+                type='text'
                 placeholder={state.userData?.lastName}
                 className={`${style.editableInputs} , bg-gray-50  input-bordered input-warning w-full `}
               />
@@ -278,7 +278,7 @@ const Edit = () => {
                     payload: e.target.value,
                   })
                 }
-                type="text"
+                type='text'
                 placeholder={state.userData?.email}
                 className={`${style.editableInputs} , bg-gray-50  input-bordered input-warning w-full `}
               />
@@ -291,7 +291,7 @@ const Edit = () => {
                 onChange={(e) =>
                   dispatch({ type: "phone", payload: e.target.value })
                 }
-                type="text"
+                type='text'
                 placeholder={state.userData?.phone}
                 className={`${style.editableInputs} , bg-gray-50  input-bordered input-warning w-full `}
               />
@@ -322,8 +322,8 @@ const Edit = () => {
                 onChange={(e) =>
                   dispatch({ type: "oldPassword", payload: e.target.value })
                 }
-                type="text"
-                placeholder="Current Password"
+                type='text'
+                placeholder='Current Password'
                 className={`${style.readOnlyInputs} , bg-gray-50  input-bordered input-success w-full `}
               />
             </label>
@@ -334,8 +334,8 @@ const Edit = () => {
                 onChange={(e) =>
                   dispatch({ type: "newPass", payload: e.target.value })
                 }
-                type="text"
-                placeholder="New Password"
+                type='text'
+                placeholder='New Password'
                 className={`${style.readOnlyInputs} , bg-gray-50  input-bordered input-success w-full `}
               />
             </label>
@@ -346,26 +346,26 @@ const Edit = () => {
                 onChange={(e) =>
                   dispatch({ type: "newConPass", payload: e.target.value })
                 }
-                type="text"
-                placeholder="Confirm New Password"
+                type='text'
+                placeholder='Confirm New Password'
                 className={`${style.readOnlyInputs} , bg-gray-50  input-bordered input-success w-full `}
               />
               {state.passError ? (
-                <p className="text-red-600 text-sm">{state.passError}</p>
+                <p className='text-red-600 text-sm'>{state.passError}</p>
               ) : (
                 ""
               )}
             </label>
             {passLoaidng ? (
               <button className={style.editButton}>
-                Changing <FaPencilAlt className="ml-2 text-white" />
+                Changing <FaPencilAlt className='ml-2 text-white' />
               </button>
             ) : (
               <button
                 onClick={() => updatePassword()}
                 className={style.editButton}
               >
-                Change <FaPencilAlt className="ml-2 text-white" />
+                Change <FaPencilAlt className='ml-2 text-white' />
               </button>
             )}
           </div>

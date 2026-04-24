@@ -9,10 +9,10 @@ const Responsive = () => {
   async function getads() {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/responsive-ads/`,
+        `https://skipthegame-live-backend.vercel.app/api/responsive-ads/`,
         {
           method: "GET",
-        }
+        },
       );
       setLoading(false);
       setAds(response?.data?.response?.links);
@@ -28,13 +28,13 @@ const Responsive = () => {
   }, []);
 
   return (
-    <div className="my-5">
+    <div className='my-5'>
       {loading ? (
         "Loading..."
       ) : (
         <div>
           <Link href={ads?.link ?? "/"}>
-            <img className="sm:w-[600px]  m-auto mt-10" src={ads?.image} />
+            <img className='sm:w-[600px]  m-auto mt-10' src={ads?.image} />
           </Link>
         </div>
       )}

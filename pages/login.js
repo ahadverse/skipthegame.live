@@ -43,7 +43,7 @@ const Login = () => {
     const data = { ...state, isLoading: true };
 
     await axios
-      .post("https://skipthegames-backend.vercel.app/api/users/login", data)
+      .post("https://skipthegame-live-backend.vercel.app/api/users/login", data)
 
       .then((response) => {
         if (response.data.message == "success") {
@@ -72,12 +72,12 @@ const Login = () => {
   return (
     <div>
       <Head>
-        <link rel="icon" href="/logo.png" />
+        <link rel='icon' href='/logo.png' />
         <title>Login</title>
       </Head>
       <div className={style.container}>
         <h1 className={style.title}>SKIPTHEGAMES</h1>
-        <h1 className="flex justify-center text-3xl font-bold mb-5">
+        <h1 className='flex justify-center text-3xl font-bold mb-5'>
           Login / SignUp
         </h1>
         {/* <form onSubmit={login}>
@@ -123,7 +123,7 @@ const Login = () => {
         </form> */}
         <div className={style.inputBox}>
           <button
-            className="btn btn-outline btn-success text-2xl hover:text-white btn-wide flex justify-between "
+            className='btn btn-outline btn-success text-2xl hover:text-white btn-wide flex justify-between '
             onClick={() =>
               signIn("google", {
                 callbackUrl: `${
@@ -132,8 +132,8 @@ const Login = () => {
               })
             }
           >
-            <FcGoogle className="text-4xl" />{" "}
-            <span className="text-sm">Sign In With Google</span>
+            <FcGoogle className='text-4xl' />{" "}
+            <span className='text-sm'>Sign In With Google</span>
           </button>
         </div>
         {/* <Image src="/upload.gif" /> */}

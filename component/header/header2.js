@@ -58,9 +58,7 @@ const Header2 = ({ linked }) => {
                     </li>
                   ) : (
                     <li>
-                      <Link href='https://skipthegames.live/dashboard/profile'>
-                        Dashboard
-                      </Link>
+                      <Link href='/dashboard/profile'>Dashboard</Link>
                     </li>
                   )}
                   <li>
@@ -83,10 +81,7 @@ const Header2 = ({ linked }) => {
               ) : (
                 <>
                   <li className=''>
-                    <Link
-                      target='_blank'
-                      href={"https://skipthegames.live/user/post"}
-                    >
+                    <Link target='_blank' href={"/user/post"}>
                       <button className={styles.postButton2}>
                         {" "}
                         + Post Ad{" "}
@@ -95,9 +90,7 @@ const Header2 = ({ linked }) => {
                   </li>
 
                   <li>
-                    <Link href='https://skipthegames.live/login'>
-                      Login/SignUp
-                    </Link>
+                    <Link href='/login'>Login/SignUp</Link>
                   </li>
                 </>
               )}
@@ -107,10 +100,7 @@ const Header2 = ({ linked }) => {
             {" "}
             <Link href='/'>SKIPTHEGAMES</Link>{" "}
           </h1>
-          <Link
-            className='hidden sm:block'
-            href={"https://skipthegames.live/user/post"}
-          >
+          <Link className='hidden sm:block' href={"/user/post"}>
             <button className={styles.postButton}> + Post Ad </button>
           </Link>
           {/*<button>
@@ -129,16 +119,13 @@ const Header2 = ({ linked }) => {
           <ul className={styles.menu}>
             {session?.user?.email ? (
               <>
-                {router.asPath ==
-                "https://skipthegames.live/dashboard/profile" ? (
+                {router.asPath == "/dashboard/profile" ? (
                   <li>
                     <Link href='/'>Home</Link>
                   </li>
                 ) : (
                   <li className='mr-2'>
-                    <Link href='https://skipthegames.live/dashboard/profile'>
-                      My Account
-                    </Link>
+                    <Link href='/dashboard/profile'>My Account</Link>
                   </li>
                 )}
                 {/*<li className="mr-2">
@@ -170,9 +157,7 @@ const Header2 = ({ linked }) => {
                 </li>*/}
 
                 <li>
-                  <Link href='https://skipthegames.live/login'>
-                    Login/SignUp
-                  </Link>
+                  <Link href='/login'>Login/SignUp</Link>
                 </li>
               </>
             )}

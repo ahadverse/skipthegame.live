@@ -4,7 +4,7 @@ import Link from "next/link";
 import React from "react";
 const Footer = dynamic(() => import("@/component/footer/footer"));
 const Header = dynamic(() => import("@/component/header/header"));
-//https://skipthegames-backend.vercel.app
+//https://skipthegame-live-backend.vercel.app
 const ContactUs = () => {
   return (
     <div>

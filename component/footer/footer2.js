@@ -38,11 +38,16 @@ const Footer = () => {
             About Us
           </Link>
         </li>
+        <li className={style.item}>
+          <Link href='/blogs' className='link text-uppercase' title='Blogs'>
+            Blogs
+          </Link>
+        </li>
 
         {user?._id && (
           <li className={style.item}>
             <Link
-              href={`https://skipthegames.live/recharge-credits/${user?._id}`}
+              href={`/recharge-credits`}
               className='link text-uppercase'
               title='Buy Credit'
             >
@@ -89,7 +94,7 @@ const Footer = () => {
             <BsYoutube className={style.insta} />
           </Link>
         </li> */}
-        <li className={style.item}>
+        {/* <li className={style.item}>
           <Link
             href='https://www.facebook.com/profile.php?id=100091135910066'
             target={"_blank"}
@@ -133,7 +138,7 @@ const Footer = () => {
           >
             <BsPinterest className={style.insta} />
           </Link>
-        </li>
+        </li> */}
       </ul>
       <p className='text-center mt-8'>Copyright © 2009 - 2024 </p>
     </div>

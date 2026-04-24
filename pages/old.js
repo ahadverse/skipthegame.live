@@ -18,10 +18,10 @@ const Name = () => {
   async function getUser() {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/links`,
+        `https://skipthegame-live-backend.vercel.app/api/links`,
         {
           method: "GET",
-        }
+        },
       );
       const data = response.data.links[0];
 
@@ -38,7 +38,7 @@ const Name = () => {
   if (router.query.category == undefined) {
     content = (
       <div>
-        <div className="btn  bg-transparent border-0 loading flex m-auto">
+        <div className='btn  bg-transparent border-0 loading flex m-auto'>
           loading
         </div>
       </div>
@@ -51,16 +51,16 @@ const Name = () => {
     } else {
       content = (
         <>
-          <div className="bg-white text-black flex flex-wrap items-center px-0 sm:px-32 ">
-            <p className="text-red-600 font-bold">Nearest Cities : </p>
+          <div className='bg-white text-black flex flex-wrap items-center px-0 sm:px-32 '>
+            <p className='text-red-600 font-bold'>Nearest Cities : </p>
             {city?.map((a) => (
-              <p className=" ml-2 underline" key={a._id}>
+              <p className=' ml-2 underline' key={a._id}>
                 <Link href={`/${a}`}>{a}</Link>
               </p>
             ))}
           </div>
           <div className={style.container}>
-            <div className="flex  flex-col">
+            <div className='flex  flex-col'>
               {category?.slice(0, 3).map((a) => (
                 <div key={a.name}>
                   <h2 className={style.cateTitlte}> {a.name} </h2>
@@ -82,7 +82,7 @@ const Name = () => {
               ))}
             </div>
 
-            <div className="flex  flex-col">
+            <div className='flex  flex-col'>
               {category?.slice(3, 5).map((a) => (
                 <div key={a.name}>
                   <h2 className={style.cateTitlte}> {a.name} </h2>
@@ -104,7 +104,7 @@ const Name = () => {
               ))}
             </div>
 
-            <div className="flex  flex-col">
+            <div className='flex  flex-col'>
               {category?.slice(5, 7).map((a) => (
                 <div key={a.name}>
                   <h2 className={style.cateTitlte}> {a.name} </h2>
@@ -126,7 +126,7 @@ const Name = () => {
               ))}
             </div>
 
-            <div className="flex  flex-col">
+            <div className='flex  flex-col'>
               {category?.slice(7, 10).map((a) => (
                 <div key={a.name}>
                   <h2 className={style.cateTitlte}> {a.name} </h2>
@@ -154,9 +154,9 @@ const Name = () => {
   }
 
   return (
-    <div className="bg-gray-200 text-black">
+    <div className='bg-gray-200 text-black'>
       <Head>
-        <link rel="icon" href="/logo.png" />
+        <link rel='icon' href='/logo.png' />
         <title>
           {router?.query?.category &&
             `Backpage ${router?.query?.category} | ${router?.query?.category} Escorts
@@ -164,7 +164,7 @@ const Name = () => {
         </title>
 
         <meta
-          name="description"
+          name='description'
           content={
             router?.query?.category &&
             `${router?.query?.category} Backpage | After backpage, SKIPTHEGAMES is the most popular classified site for ${router?.query?.category} Escorts. 
@@ -174,7 +174,7 @@ Explore SKIPTHEGAMES.com now!`
           }
         />
         <meta
-          name="keywords"
+          name='keywords'
           content={
             router?.query?.category &&
             `Backpages ${router?.query?.category}, 
@@ -193,35 +193,35 @@ Explore SKIPTHEGAMES.com now!`
             Monterey escort`
           }
         />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name='viewport' content='width=device-width, initial-scale=1' />
       </Head>
       <Headers />
       {links ? (
-        <div className="flex justify-around text-xl p-2 text-blue-600">
+        <div className='flex justify-around text-xl p-2 text-blue-600'>
           <Link
-            target="_blank"
-            rel="noopener noreferrer"
+            target='_blank'
+            rel='noopener noreferrer'
             href={`${links?.shemale}`}
           >
             Shemale Escorts
           </Link>{" "}
           <Link
-            target="_blank"
-            rel="noopener noreferrer"
+            target='_blank'
+            rel='noopener noreferrer'
             href={`${links?.meet}`}
           >
             Meet & Fuck
           </Link>{" "}
           <Link
-            target="_blank"
-            rel="noopener noreferrer"
+            target='_blank'
+            rel='noopener noreferrer'
             href={`${links?.live}`}
           >
             Live Escorts
           </Link>{" "}
         </div>
       ) : (
-        <div className="flex justify-around text-xl p-2 text-blue-600">
+        <div className='flex justify-around text-xl p-2 text-blue-600'>
           <Link href={`#`}>Shemale Escorts</Link>{" "}
           <Link href={`#`}>Meet & Fuck</Link>{" "}
           <Link href={`#`}>Live Escorts</Link>{" "}

@@ -31,10 +31,10 @@ const Dashboards = () => {
     if (session) {
       try {
         const response = await axios.get(
-          `https://skipthegames-backend.vercel.app/api/products/posterid/${session?.user?.id}?page=${pages}&searchText=${searchText}&status=${status}&category=${category}`,
+          `https://skipthegame-live-backend.vercel.app/api/products/posterid/${session?.user?.id}?page=${pages}&searchText=${searchText}&status=${status}&category=${category}`,
           {
             method: "GET",
-          }
+          },
         );
         setLoading(false);
         if (response?.code == 404) {
@@ -74,8 +74,8 @@ const Dashboards = () => {
       if (result.isConfirmed) {
         axios
           .delete(
-            `https://skipthegames-backend.vercel.app/api/products/${id}`,
-            {}
+            `https://skipthegame-live-backend.vercel.app/api/products/${id}`,
+            {},
           )
           .then((response) => {
             if (response.data.status == "success") {
@@ -118,61 +118,61 @@ const Dashboards = () => {
   };
 
   return (
-    <div className="bg-gray-100">
+    <div className='bg-gray-100'>
       <Head>
         <title>My Profile</title>
       </Head>
       <Header />
-      <div className="bg-white m-1 sm:m-5">
-        <div className="p-2 flex justify-between ">
+      <div className='bg-white m-1 sm:m-5'>
+        <div className='p-2 flex justify-between '>
           <div>
-            <button className="btn bg-white text-info btn-info hover:text-white">
+            <button className='btn bg-white text-info btn-info hover:text-white'>
               Credits : {users?.credit?.toFixed(2)}
             </button>
-            <button className="btn btn-outline btn-info">
+            <button className='btn btn-outline btn-info'>
               Ads : {ads?.length ? page : 0}
             </button>
           </div>
           <div>
-            <p className="text-lg sm:text-3xl text-black">
+            <p className='text-lg sm:text-3xl text-black'>
               {session?.user?.email}
             </p>
-            <Link className="text-blue-400" href={`/user/edit/${users._id}`}>
+            <Link className='text-blue-400' href={`/user/edit/${users._id}`}>
               Edit Profile
             </Link>
           </div>
         </div>
-        <div className="m-0 sm:m-10">
-          <div className="bg-black text-white my-5 p-2 flex justify-between rounded  shadow-lg shadow-blue-500/50">
+        <div className='m-0 sm:m-10'>
+          <div className='bg-black text-white my-5 p-2 flex justify-between rounded  shadow-lg shadow-blue-500/50'>
             <span>
               <Link
                 href={"/dashboard/profile"}
-                className="hover:text-blue-400 hover:underline"
+                className='hover:text-blue-400 hover:underline'
               >
                 My Profile
               </Link>
               <Link
                 href={"/dashboard/recharge"}
-                className="ml-5 hover:text-blue-400 hover:underline"
+                className='ml-5 hover:text-blue-400 hover:underline'
               >
                 My Recharge
               </Link>
             </span>
             <Link
-              className="text-sm sm:text-xl p-1 bg-red-600 font-bold text-white"
+              className='text-sm sm:text-xl p-1 bg-red-600 font-bold text-white'
               href={`/recharge-credits`}
             >
               Buy Credit
             </Link>
           </div>
-          <div className="flex justify-between items-center">
+          <div className='flex justify-between items-center'>
             <div>
               <Select
                 showSearch
-                className="w-36"
+                className='w-36'
                 allowClear
-                placeholder="Select a Category"
-                optionFilterProp="children"
+                placeholder='Select a Category'
+                optionFilterProp='children'
                 onChange={onChangeCategory}
                 filterOption={(input, option) =>
                   (option?.label ?? "")
@@ -185,9 +185,9 @@ const Dashboards = () => {
                 }))}
               />
               <Select
-                placeholder="Select a Status"
-                className="w-36"
-                optionFilterProp="children"
+                placeholder='Select a Status'
+                className='w-36'
+                optionFilterProp='children'
                 onChange={onChangeStatus}
                 allowClear
                 filterOption={(input, option) =>
@@ -208,33 +208,33 @@ const Dashboards = () => {
               />
             </div>
             <Search
-              className="w-72"
-              placeholder="Post Name"
+              className='w-72'
+              placeholder='Post Name'
               onSearch={onSearch}
               allowClear
               enterButton
             />
           </div>
           {loading ? (
-            <button className="btn w-full m-auto  bg-transparent  text-red-400 btn-wide border-0 loading">
+            <button className='btn w-full m-auto  bg-transparent  text-red-400 btn-wide border-0 loading'>
               loading....
             </button>
           ) : (
             <>
               {" "}
               {ads?.length == 0 ? (
-                <p className="text-3xl text-center ">No Data Found</p>
+                <p className='text-3xl text-center '>No Data Found</p>
               ) : (
-                <div className="overflow-x-auto text-black">
-                  <table className="table table-compact w-full">
+                <div className='overflow-x-auto text-black'>
+                  <table className='table table-compact w-full'>
                     <thead>
                       <tr>
-                        <th className="bg-black text-white"></th>
-                        <th className="bg-black text-white">Date</th>
-                        <th className="bg-black text-white">Title</th>
-                        <th className="bg-black text-white">Category</th>
-                        <th className="bg-black text-white">Premium</th>
-                        <th className="w-2/12 bg-black text-white">Action</th>
+                        <th className='bg-black text-white'></th>
+                        <th className='bg-black text-white'>Date</th>
+                        <th className='bg-black text-white'>Title</th>
+                        <th className='bg-black text-white'>Category</th>
+                        <th className='bg-black text-white'>Premium</th>
+                        <th className='w-2/12 bg-black text-white'>Action</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -246,31 +246,31 @@ const Dashboards = () => {
                           <td>
                             {a.category} &#62; {a.subCategory}
                           </td>
-                          <td className="text-center">
+                          <td className='text-center'>
                             {a.isPremium ? (
-                              <p className="bg-green-600 sm:w-2/12 w-6/12 rounded text-white">
+                              <p className='bg-green-600 sm:w-2/12 w-6/12 rounded text-white'>
                                 No
                               </p>
                             ) : (
-                              <p className="bg-red-600 sm:w-2/12 w-6/12 rounded text-white">
+                              <p className='bg-red-600 sm:w-2/12 w-6/12 rounded text-white'>
                                 Yes
                               </p>
                             )}
                           </td>
-                          <td className="flex justify-between">
+                          <td className='flex justify-between'>
                             {" "}
                             <Link href={`/my-post/update/${a._id}`}>
-                              <button className="btn btn-xs btn-info">
+                              <button className='btn btn-xs btn-info'>
                                 Edit
                               </button>
                             </Link>{" "}
                             <Link href={`/my-post/${a._id}`}>
-                              <button className="btn btn-xs btn-warning">
+                              <button className='btn btn-xs btn-warning'>
                                 View
                               </button>
                             </Link>
                             <button
-                              className="btn btn-xs btn-error"
+                              className='btn btn-xs btn-error'
                               onClick={() => deletePost(a._id)}
                             >
                               Delete
@@ -286,7 +286,7 @@ const Dashboards = () => {
           )}
         </div>
         <Pagination
-          className="flex justify-center"
+          className='flex justify-center'
           defaultCurrent={pages}
           pageSize={10}
           onChange={onChange}

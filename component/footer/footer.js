@@ -23,29 +23,34 @@ const Footer = () => {
 
   return (
     <div>
-      <footer className="main-footer">
+      <footer className='main-footer'>
         <div className={style.container}>
           <ul className={style.footer}>
             <li className={style.item}>
-              <Link href="/" className="link text-uppercase" title="Home">
+              <Link href='/' className='link text-uppercase' title='Home'>
                 Home
               </Link>
             </li>
             <li className={style.item}>
               <Link
-                href="/about-us"
-                className="link text-uppercase"
-                title="About us"
+                href='/about-us'
+                className='link text-uppercase'
+                title='About us'
               >
                 About us
+              </Link>
+            </li>
+            <li className={style.item}>
+              <Link href='/blogs' className='link text-uppercase' title='Blogs'>
+                Blogs
               </Link>
             </li>
             {user?._id && (
               <li className={style.item}>
                 <Link
-                  href={`/recharge-credits/${user?._id}`}
-                  className="link text-uppercase"
-                  title="Buy Credit"
+                  href={`/recharge-credits`}
+                  className='link text-uppercase'
+                  title='Buy Credit'
                 >
                   Buy Credit
                 </Link>
@@ -54,9 +59,9 @@ const Footer = () => {
 
             <li className={style.item}>
               <Link
-                href="/contact-us"
-                className="link text-uppercase"
-                title="Contact"
+                href='/contact-us'
+                className='link text-uppercase'
+                title='Contact'
               >
                 Contact
               </Link>
@@ -64,20 +69,20 @@ const Footer = () => {
 
             <li className={style.item}>
               <Link
-                href="/privacy-policy"
-                className="link text-uppercase"
-                title="Privacy"
+                href='/privacy-policy'
+                className='link text-uppercase'
+                title='Privacy'
               >
                 Privacy
               </Link>
             </li>
             <li className={style.item}>
-              <Link href="/terms" className="link text-uppercase" title="Terms">
+              <Link href='/terms' className='link text-uppercase' title='Terms'>
                 Terms
               </Link>
             </li>
           </ul>
-          {/*<ul className={style.footer}>
+          <ul className={style.footer}>
             <li className={style.item}>
               <Link href={"/skip-the-games"}>Skip the Games</Link>
             </li>
@@ -119,7 +124,7 @@ const Footer = () => {
                 Skip The Games Cape cod
               </Link>
             </li>
-          </ul>*/}
+          </ul>
           <br />
           <br />
           <br />
@@ -136,35 +141,35 @@ const Footer = () => {
                 <BsYoutube className={style.insta} />
               </Link>
             </li> */}
-            <li className={style.item}>
+            {/* <li className={style.item}>
               <Link
-                href="https://www.facebook.com/profile.php?id=100091135910066"
+                href='https://www.facebook.com/profile.php?id=100091135910066'
                 target={"_blank"}
-                rel="noopener noreferrer"
-                className="link text-uppercase"
-                title="Facebook"
+                rel='noopener noreferrer'
+                className='link text-uppercase'
+                title='Facebook'
               >
                 <AiFillFacebook className={style.facebook} />
               </Link>
             </li>
             <li className={style.item}>
               <Link
-                href="https://www.instagram.com/adbacklist/"
+                href='https://www.instagram.com/adbacklist/'
                 target={"_blank"}
-                rel="noopener noreferrer"
-                className="link text-uppercase"
-                title="Instagram"
+                rel='noopener noreferrer'
+                className='link text-uppercase'
+                title='Instagram'
               >
                 <AiFillInstagram className={style.insta} />
               </Link>
             </li>
             <li className={style.item}>
               <Link
-                href="https://twitter.com/Adbacklist"
+                href='https://twitter.com/Adbacklist'
                 target={"_blank"}
-                rel="noopener noreferrer"
-                className="link text-uppercase"
-                title="Twitter"
+                rel='noopener noreferrer'
+                className='link text-uppercase'
+                title='Twitter'
               >
                 <AiFillTwitterSquare className={style.facebook} />
               </Link>
@@ -172,19 +177,19 @@ const Footer = () => {
 
             <li className={style.item}>
               <Link
-                href="https://www.pinterest.com/adbacklist/"
+                href='https://www.pinterest.com/adbacklist/'
                 target={"_blank"}
-                rel="noopener noreferrer"
-                className="link text-uppercase"
-                title="Pinterest"
+                rel='noopener noreferrer'
+                className='link text-uppercase'
+                title='Pinterest'
               >
                 <BsPinterest className={style.insta} />
               </Link>
-            </li>
+            </li> */}
           </ul>
         </div>
       </footer>
-      <p className="text-center mt-8">Copyright © 2009 - 2024 </p>
+      <p className='text-center mt-8'>Copyright © 2009 - 2026 </p>
     </div>
   );
 };

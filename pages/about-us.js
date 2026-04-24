@@ -90,7 +90,7 @@ const AboutUs = () => {
           Also, we provide a Notification update service you can join by email
           and other Social Media Platforms, and all Links you can get on the
           Homepage visit now.
-          <a href='https://skipthegames.live/'> Skipthegames </a>
+          <a href='/'> Skipthegames </a>
         </p>
         <h3>
           <b>About Skipthegames</b>
@@ -103,10 +103,10 @@ const AboutUs = () => {
         <p>
           This Website is Created By Skipthegames to help people because many
           people are still spending hours of time to get exact information so,
-          this is the only motive to create{" "}
-          <a href>"https://skipthegames.live/"Skipthegames</a> to help people
-          and provide them a better web experience. Also, This About Us Page is
-          Generated With <a href='https://soumyahelp.com'>Soumya help</a>
+          this is the only motive to create <a href>"/"Skipthegames</a> to help
+          people and provide them a better web experience. Also, This About Us
+          Page is Generated With{" "}
+          <a href='https://soumyahelp.com'>Soumya help</a>
         </p>
         <>
           <p>
@@ -153,8 +153,7 @@ const AboutUs = () => {
           </p>
           <p>
             If you want to contact us then you can contact us by our contact us
-            form. Go to homepage{" "}
-            <a href='https://skipthegames.live/'>Skipthegames</a>
+            form. Go to homepage <a href='/'>Skipthegames</a>
             <a href='https://soumyahelp.com/about-us-generator/'>.</a>
           </p>
           <center>

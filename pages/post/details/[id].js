@@ -12,8 +12,8 @@ import { AiOutlineMail } from "react-icons/ai";
 import { BsTelephone } from "react-icons/bs";
 import { ImBlocked } from "react-icons/im";
 import { findPostMeta } from "@/component/postmeta";
-import Script from "next/script";
-import { data } from "autoprefixer";
+
+const myLink = process.env.NEXT_PUBLIC_OFFERLINK;
 
 const Details = () => {
   const router = useRouter();
@@ -38,14 +38,39 @@ const Details = () => {
   async function getUser(id) {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/products/${id}`,
+        `https://skipthegame-live-backend.vercel.app/api/products/${id}`,
       );
-
-      setLinks(response.data.links?.[0]);
       setPost(response.data.data[0]);
-      setResposiveAds(response.data.responsiveads);
-      setRainbow(response.data.rainbow);
       setAds(response.data.related);
+
+      let userGroup = Cookies.get("userGroup");
+      if (!userGroup) {
+        userGroup = Math.random() < 0.5 ? "0" : "1";
+        Cookies.set("userGroup", userGroup);
+      }
+
+      if (userGroup === "0") {
+        setLinks({
+          shemale: myLink,
+          meet: myLink,
+          live: myLink,
+        });
+        setRainbow({
+          text: "Fall In Love with Live Cam Girls",
+          link: myLink,
+        });
+
+        setResposiveAds({
+          image: response.data.responsiveads?.image,
+          link: myLink,
+        });
+      } else {
+        // Use API data normally
+        setLinks(response.data.links?.[0]);
+        setResposiveAds(response.data.responsiveads);
+        setRainbow(response.data.rainbow);
+      }
+
       setLoading(false);
     } catch (error) {
       setLoading(false);
@@ -66,11 +91,7 @@ const Details = () => {
           name='description'
           content={`${postDetails?.description?.slice(0, 318)}`}
         />{" "}
-        <link
-          name='canonical'
-          rel='canonical'
-          href={`https://skipthegames.live${router?.asPath}`}
-        />{" "}
+        <link name='canonical' rel='canonical' href={`${router?.asPath}`} />{" "}
         <meta name='viewport' content='width=device-width, initial-scale=1' />
         <meta name='keywords' content={`${meta?.keywords}`} />
       </Head>

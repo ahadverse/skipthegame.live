@@ -52,9 +52,9 @@ let initialState = {
   getBase64 = (e) =>
     new Promise((t, o) => {
       let a = new FileReader();
-      a.readAsDataURL(e),
+      (a.readAsDataURL(e),
         (a.onload = () => t(a.result)),
-        (a.onerror = (e) => o(e));
+        (a.onerror = (e) => o(e)));
     }),
   Post = () => {
     const [loading, setLoading] = i(false);
@@ -78,10 +78,10 @@ let initialState = {
       [O, S] = i([]),
       k = () => w(!1),
       v = async (e) => {
-        e.url || e.preview || (e.preview = await getBase64(e.originFileObj)),
+        (e.url || e.preview || (e.preview = await getBase64(e.originFileObj)),
           P(e.url || e.preview),
           w(!0),
-          T(e.name || e.url.substring(e.url.lastIndexOf("/") + 1));
+          T(e.name || e.url.substring(e.url.lastIndexOf("/") + 1)));
       },
       C = ({ fileList: e }) => {
         S(e);
@@ -116,10 +116,10 @@ let initialState = {
     async function posts(id) {
       try {
         const response = await axios.get(
-          `https://skipthegames-backend.vercel.app/api/products/${id}`,
+          `https://skipthegame-live-backend.vercel.app/api/products/${id}`,
           {
             method: "GET",
-          }
+          },
         );
 
         const newPost = response.data.data.product?.[0];
@@ -167,11 +167,11 @@ let initialState = {
           } else {
             r.append("images", O[0].originFileObj);
             await fetch(
-              "https://skipthegames-backend.vercel.app/api/files/files",
+              "https://skipthegame-live-backend.vercel.app/api/files/files",
               {
                 method: "POST",
                 body: r,
-              }
+              },
             )
               .then((e) => e.json())
               .then((e) => {
@@ -186,11 +186,11 @@ let initialState = {
           } else {
             r.append("images", O[1].originFileObj);
             await fetch(
-              "https://skipthegames-backend.vercel.app/api/files/files",
+              "https://skipthegame-live-backend.vercel.app/api/files/files",
               {
                 method: "POST",
                 body: r,
-              }
+              },
             )
               .then((e) => e.json())
               .then((e) => {
@@ -205,11 +205,11 @@ let initialState = {
           } else {
             r.append("images", O[2].originFileObj);
             await fetch(
-              "https://skipthegames-backend.vercel.app/api/files/files",
+              "https://skipthegame-live-backend.vercel.app/api/files/files",
               {
                 method: "POST",
                 body: r,
-              }
+              },
             )
               .then((e) => e.json())
               .then((e) => {
@@ -224,11 +224,11 @@ let initialState = {
           } else {
             r.append("images", O[3].originFileObj);
             await fetch(
-              "https://skipthegames-backend.vercel.app/api/files/files",
+              "https://skipthegame-live-backend.vercel.app/api/files/files",
               {
                 method: "POST",
                 body: r,
-              }
+              },
             )
               .then((e) => e.json())
               .then((e) => {
@@ -245,9 +245,9 @@ let initialState = {
 
         await axios
           .patch(
-            `https://skipthegames-backend.vercel.app/api/products/${e.query.id}`,
+            `https://skipthegame-live-backend.vercel.app/api/products/${e.query.id}`,
             o,
-            options
+            options,
           )
           .then((res) => {
             g(!1);
@@ -268,7 +268,7 @@ let initialState = {
       },
       B = (
         <div>
-          <AiFillPlusCircle className="text-2xl sm:text-4xl m-auto" />
+          <AiFillPlusCircle className='text-2xl sm:text-4xl m-auto' />
 
           <div style={{ marginTop: 8 }}>Upload</div>
         </div>
@@ -279,17 +279,17 @@ let initialState = {
         <e>
           <title>Post Ads</title>
 
-          <link rel="icon" href="/logo.png" />
+          <link rel='icon' href='/logo.png' />
         </e>
         <Header></Header>
 
-        <div className="bg-gray-100 p-5">
-          <div className="bg-white p-5 ">
-            <h1 className="text-black font-bold text-2xl">Edit Post</h1>
+        <div className='bg-gray-100 p-5'>
+          <div className='bg-white p-5 '>
+            <h1 className='text-black font-bold text-2xl'>Edit Post</h1>
 
             <hr />
 
-            <p className="text-black text-xs text-right">
+            <p className='text-black text-xs text-right'>
               {" "}
               Only 2 images can be changed. max size 2MB each
             </p>
@@ -297,12 +297,12 @@ let initialState = {
             <div>
               <div>
                 {loading ? (
-                  <p className="text-center">loading images</p>
+                  <p className='text-center'>loading images</p>
                 ) : (
                   <div className={n.imageContainer}>
                     <Upload
                       action={!1}
-                      listType="picture-card"
+                      listType='picture-card'
                       fileList={O}
                       beforeUpload={beforeUpload}
                       onPreview={v}
@@ -312,62 +312,62 @@ let initialState = {
                     </Upload>
 
                     <Modal open={h} title={j} footer={null} onCancel={k}>
-                      <img alt="example" style={{ width: "100%" }} src={_} />
+                      <img alt='example' style={{ width: "100%" }} src={_} />
                     </Modal>
                   </div>
                 )}
               </div>
 
               <div className={n.formDiv}>
-                <label className="text-black font-bold text-xs sm:text-xl mb-5">
+                <label className='text-black font-bold text-xs sm:text-xl mb-5'>
                   Title :
                   <br />
                   <input
                     onChange={(e) =>
                       b({ type: "name", payload: e.target.value })
                     }
-                    type="text"
+                    type='text'
                     defaultValue={a?.name}
-                    className="input bg-gray-100  w-full "
+                    className='input bg-gray-100  w-full '
                   />
                 </label>
 
-                <label className="text-black font-bold text-xs sm:text-xl mb-5">
+                <label className='text-black font-bold text-xs sm:text-xl mb-5'>
                   Phone :
                   <br />
                   <input
-                    type="number"
+                    type='number'
                     onChange={(e) =>
                       b({ type: "phone", payload: e.target.value })
                     }
                     defaultValue={a?.phone}
-                    className="input bg-gray-100  w-full "
+                    className='input bg-gray-100  w-full '
                   />
                 </label>
 
-                <label className="text-black font-bold text-xs sm:text-xl">
+                <label className='text-black font-bold text-xs sm:text-xl'>
                   Email :
                   <br />
                   <input
-                    type="email"
+                    type='email'
                     onChange={(e) =>
                       b({ type: "email", payload: e.target.value })
                     }
                     defaultValue={a?.email}
-                    className="input bg-gray-100 w-full "
+                    className='input bg-gray-100 w-full '
                   />
                 </label>
 
-                <label className="text-black font-bold text-xs sm:text-xl">
+                <label className='text-black font-bold text-xs sm:text-xl'>
                   Your Age :
                   <br />
                   <input
-                    type="number"
+                    type='number'
                     onChange={(e) =>
                       b({ type: "age", payload: e.target.value })
                     }
                     defaultValue={a?.age}
-                    className="input bg-gray-100  w-full "
+                    className='input bg-gray-100  w-full '
                   />
                 </label>
               </div>
@@ -375,18 +375,18 @@ let initialState = {
               <br />
 
               <div className={n.formDiv}>
-                <label className="text-black font-bold text-xs sm:text-xl">
+                <label className='text-black font-bold text-xs sm:text-xl'>
                   Category :
                   <br />
                   <select
-                    name="category"
-                    id="category"
+                    name='category'
+                    id='category'
                     onChange={(e) =>
                       b({ type: "category", payload: e.target.value })
                     }
-                    className="input bg-gray-100 w-full"
+                    className='input bg-gray-100 w-full'
                   >
-                    <option value="category">{a?.category}</option>
+                    <option value='category'>{a?.category}</option>
 
                     {y?.map((e) => (
                       <option value={e?.name}>{e?.name}</option>
@@ -394,18 +394,18 @@ let initialState = {
                   </select>
                 </label>
 
-                <label className="text-black font-bold text-xs sm:text-xl">
+                <label className='text-black font-bold text-xs sm:text-xl'>
                   Sub Category :
                   <br />
                   <select
-                    name="category"
-                    id="category"
+                    name='category'
+                    id='category'
                     onChange={(e) =>
                       b({ type: "subCategory", payload: e.target.value })
                     }
-                    className="input bg-gray-100  w-full "
+                    className='input bg-gray-100  w-full '
                   >
-                    <option value="category">{a?.subCategory}</option>
+                    <option value='category'>{a?.subCategory}</option>
 
                     {F?.children?.map((e) => (
                       <option value={e?.name}>{e?.name}</option>
@@ -414,13 +414,13 @@ let initialState = {
                 </label>
               </div>
 
-              <div className="sm:w-3/4 w-full m-auto pt-10 ">
-                <label className="text-black font-bold text-xs sm:text-xl">
+              <div className='sm:w-3/4 w-full m-auto pt-10 '>
+                <label className='text-black font-bold text-xs sm:text-xl'>
                   Description :
                   <br />
                   <Editor
                     onBlur={log}
-                    apiKey="85y33d08bi5k84w3nxa07aq607ko8v165dau2joyygooce9j"
+                    apiKey='85y33d08bi5k84w3nxa07aq607ko8v165dau2joyygooce9j'
                     onInit={(evt, editor) => (editorRef.current = editor)}
                     initialValue={a.description}
                     init={{
@@ -462,8 +462,8 @@ let initialState = {
               </div>
 
               {a?.city !== "" ? (
-                <div className="sm:w-3/4 w-full  m-auto pt-10 ">
-                  <label className="text-black font-bold text-xs sm:text-xl">
+                <div className='sm:w-3/4 w-full  m-auto pt-10 '>
+                  <label className='text-black font-bold text-xs sm:text-xl'>
                     Selected Area :
                     <div className={n.locationLi}>
                       <li>{a?.city}</li>
@@ -471,15 +471,15 @@ let initialState = {
                   </label>
                 </div>
               ) : (
-                <div className="sm:w-3/4 w-full  m-auto pt-10 ">
-                  <label className="text-black font-bold text-xs sm:text-xl">
+                <div className='sm:w-3/4 w-full  m-auto pt-10 '>
+                  <label className='text-black font-bold text-xs sm:text-xl'>
                     Selected Area :
                     <div className={n.locationLi}>
                       {a?.cities && (
                         <>
                           {" "}
                           {a?.cities?.map((a) => (
-                            <li className="list-decimal mr-1" key={a}>
+                            <li className='list-decimal mr-1' key={a}>
                               {a}
                             </li>
                           ))}
@@ -490,18 +490,18 @@ let initialState = {
                 </div>
               )}
 
-              <p className="text-red-600 text-xs">{a.error}</p>
+              <p className='text-red-600 text-xs'>{a.error}</p>
 
-              <div className="sm:w-3/4 w-full m-auto pt-10 ">
+              <div className='sm:w-3/4 w-full m-auto pt-10 '>
                 {users?.credit < local || local == "null" ? (
                   <>
-                    <button className={n.postButton} disabled role="button">
+                    <button className={n.postButton} disabled role='button'>
                       Submit Post
                     </button>
                     <br />
                     <Link
                       href={`/recharge-credits/${users?._id}`}
-                      className="rounded bg-green-400 font-bold text-white p-2 hover:bg-red-400"
+                      className='rounded bg-green-400 font-bold text-white p-2 hover:bg-red-400'
                     >
                       Add Credits
                     </Link>
@@ -511,7 +511,7 @@ let initialState = {
                     {d ? (
                       <button
                         className={`${n.postButton} loading`}
-                        role="button"
+                        role='button'
                       >
                         Wait...
                       </button>
@@ -519,7 +519,7 @@ let initialState = {
                       <button
                         className={n.postButton}
                         onClick={() => q(e?.query?.name)}
-                        role="button"
+                        role='button'
                       >
                         Submit Post
                       </button>

@@ -12,7 +12,10 @@ export const authOptions = {
   callbacks: {
     async signIn({ user, profile }) {
       await axios
-        .post("https://skipthegames-backend.vercel.app/api/users/save", profile)
+        .post(
+          "https://skipthegame-live-backend.vercel.app/api/users/save",
+          profile,
+        )
 
         .then((response) => {
           user.id = response.data.isExist._id;

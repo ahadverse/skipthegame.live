@@ -27,13 +27,30 @@ const PostList = () => {
   const [category, setCategory] = useState("Adult Jobs");
   const [reload, setReload] = useState(false);
 
+  const myLink = process.env.NEXT_PUBLIC_OFFERLINK;
+
   async function getPosts() {
     try {
       const response = await axios.get(
-        `https://skipthegames-backend.vercel.app/api/products/all?page=${current}&category=${category}&state=${router?.query?.post}`,
+        `https://skipthegame-live-backend.vercel.app/api/products/all?page=${current}&category=${category}&state=${router?.query?.post}`,
       );
 
-      setLinks(response.data.links?.[0]);
+      let userGroup = Cookies.get("userGroup");
+      if (!userGroup) {
+        userGroup = Math.random() < 0.5 ? "0" : "1";
+        Cookies.set("userGroup", userGroup);
+      }
+
+      if (userGroup === "0") {
+        setLinks({
+          shemale: myLink,
+          meet: myLink,
+          live: myLink,
+        });
+      } else {
+        setLinks(response.data.links?.[0]);
+      }
+
       setPage(response.data.pages);
       setGallery(response.data.data.products);
       const premiumPost = response.data.data.products?.filter(
@@ -137,7 +154,7 @@ const PostList = () => {
         <link
           name='canonical'
           rel='canonical'
-          href={`https://skipthegames.live${router?.asPath}`}
+          href={`${router?.asPath}`}
         />{" "}
         <meta name='robots' content='index,follow' />
       </Head>
