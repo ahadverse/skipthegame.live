@@ -7,7 +7,7 @@ class WebDocument extends Document {
         <Head>
           <meta
             name='google-site-verification'
-            content='dSze8Rpk6QEUmJt5C5_jCIvX0YE_Il4Zy06PPAyW85c'
+            content='D7slGrtJVKsoc3oIfFCGxccxBASnA2lrXsDYh0DH9dM'
           />
           <Script
             async
