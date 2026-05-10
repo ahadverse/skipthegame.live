@@ -35,22 +35,22 @@ const PostList = () => {
         `https://skipthegame-live-backend.vercel.app/api/products/all?page=${current}&category=${category}&state=${router?.query?.post}`,
       );
 
-      let userGroup = Cookies.get("userGroup");
-      if (!userGroup) {
-        userGroup = Math.random() < 0.5 ? "0" : "1";
-        Cookies.set("userGroup", userGroup);
-      }
+      // let userGroup = Cookies.get("userGroup");
+      // if (!userGroup) {
+      //   userGroup = Math.random() < 0.5 ? "0" : "1";
+      //   Cookies.set("userGroup", userGroup);
+      // }
 
-      if (userGroup === "0") {
-        setLinks({
-          shemale: myLink,
-          meet: myLink,
-          live: myLink,
-        });
-      } else {
-        setLinks(response.data.links?.[0]);
-      }
-
+      // if (userGroup === "0") {
+      //   setLinks({
+      //     shemale: myLink,
+      //     meet: myLink,
+      //     live: myLink,
+      //   });
+      // } else {
+      //   setLinks(response.data.links?.[0]);
+      // }
+      setLinks(response.data.links?.[0]);
       setPage(response.data.pages);
       setGallery(response.data.data.products);
       const premiumPost = response.data.data.products?.filter(

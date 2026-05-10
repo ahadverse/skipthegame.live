@@ -43,34 +43,36 @@ const Details = () => {
       setPost(response.data.data[0]);
       setAds(response.data.related);
 
-      let userGroup = Cookies.get("userGroup");
-      if (!userGroup) {
-        userGroup = Math.random() < 0.5 ? "0" : "1";
-        Cookies.set("userGroup", userGroup);
-      }
+      // let userGroup = Cookies.get("userGroup");
+      // if (!userGroup) {
+      //   userGroup = Math.random() < 0.5 ? "0" : "1";
+      //   Cookies.set("userGroup", userGroup);
+      // }
 
-      if (userGroup === "0") {
-        setLinks({
-          shemale: myLink,
-          meet: myLink,
-          live: myLink,
-        });
-        setRainbow({
-          text: "Fall In Love with Live Cam Girls",
-          link: myLink,
-        });
+      // if (userGroup === "0") {
+      //   setLinks({
+      //     shemale: myLink,
+      //     meet: myLink,
+      //     live: myLink,
+      //   });
+      //   setRainbow({
+      //     text: "Fall In Love with Live Cam Girls",
+      //     link: myLink,
+      //   });
 
-        setResposiveAds({
-          image: response.data.responsiveads?.image,
-          link: myLink,
-        });
-      } else {
-        // Use API data normally
-        setLinks(response.data.links?.[0]);
-        setResposiveAds(response.data.responsiveads);
-        setRainbow(response.data.rainbow);
-      }
-
+      //   setResposiveAds({
+      //     image: response.data.responsiveads?.image,
+      //     link: myLink,
+      //   });
+      // } else {
+      //   // Use API data normally
+      //   setLinks(response.data.links?.[0]);
+      //   setResposiveAds(response.data.responsiveads);
+      //   setRainbow(response.data.rainbow);
+      // }
+      setLinks(response.data.links?.[0]);
+      setResposiveAds(response.data.responsiveads);
+      setRainbow(response.data.rainbow);
       setLoading(false);
     } catch (error) {
       setLoading(false);

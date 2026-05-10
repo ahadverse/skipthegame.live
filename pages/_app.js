@@ -1,3 +1,4 @@
+import InPagePushAd from "@/component/InPagePushAd";
 import "@/styles/globals.css";
 import { SessionProvider } from "next-auth/react";
 import Script from "next/script";
@@ -18,6 +19,7 @@ export default function App({
         value={{ blogcurrent, setBlogCurrent, catKey, setCatKey }}
       >
         <Component {...pageProps} />
+        <InPagePushAd />
       </MyContext.Provider>
     </SessionProvider>
   );
