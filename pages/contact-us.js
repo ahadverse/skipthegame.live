@@ -1,19 +1,18 @@
 import dynamic from "next/dynamic";
-import Head from "next/head";
 import Link from "next/link";
 import React from "react";
+import SeoHead from "@/component/SeoHead";
 const Footer = dynamic(() => import("@/component/footer/footer"));
 const Header = dynamic(() => import("@/component/header/header"));
 //https://skipthegame-live-backend.vercel.app
 const ContactUs = () => {
   return (
     <div>
-      <Head>
-        <title>
-          <link rel='icon' href='/logo.png' />
-          Contact Us
-        </title>
-      </Head>
+      <SeoHead
+        title="Contact Us — Skip The Games"
+        description="Get in touch with Skip The Games. Our support team is available to assist you with any questions."
+        canonical="/contact-us"
+      />
       <Header />
       <div className='w-11/12 m-auto pt-10 sm:w-5/6'>
         <h1 className='text-xl font-bold sm:text-3xl text-white'>Contact Us</h1>

@@ -1,16 +1,17 @@
 import dynamic from "next/dynamic";
-import Head from "next/head";
 import React from "react";
+import SeoHead from "@/component/SeoHead";
 const Footer = dynamic(() => import("@/component/footer/footer2"));
 const Header = dynamic(() => import("@/component/header/header"));
 
 const PrivacyPolicy = () => {
   return (
     <div>
-      <Head>
-        <link rel="icon" href="/logo.png" />
-        <title>Privacy Policy</title>
-      </Head>
+      <SeoHead
+        title="Privacy Policy — Skip The Games"
+        description="Read the Privacy Policy of Skip The Games to understand how we collect and use your data."
+        canonical="/privacy-policy"
+      />
       <Header />
       <div className="w-11/12 m-auto pt-10 sm:w-5/6">
         <h1 className="text-xl font-bold sm:text-3xl text-white">

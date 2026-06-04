@@ -2,8 +2,8 @@ import React, { useEffect, useState } from "react";
 import { AiOutlineMail, AiFillLock } from "react-icons/ai";
 import Link from "next/link";
 import { useRouter } from "next/router";
-import Head from "next/head";
 import dynamic from "next/dynamic";
+import SeoHead from "@/component/SeoHead";
 import { FcGoogle } from "react-icons/fc";
 import { signIn } from "next-auth/react";
 
@@ -71,10 +71,12 @@ const Login = () => {
 
   return (
     <div>
-      <Head>
-        <link rel='icon' href='/logo.png' />
-        <title>Login</title>
-      </Head>
+      <SeoHead
+        title="Login — Skip The Games"
+        description="Login to your Skip The Games account."
+        canonical="/login"
+        noindex={true}
+      />
       <div className={style.container}>
         <h1 className={style.title}>SKIPTHEGAMES</h1>
         <h1 className='flex justify-center text-3xl font-bold mb-5'>

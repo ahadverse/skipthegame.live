@@ -1,2401 +1,2401 @@
 const generateSiteMap = () => {
   return `<?xml version="1.0" encoding="UTF-8"?>
   <!--	created with www.mysitemapgenerator.com	-->
-  <urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-<loc>https://SKIPTHEGAMES.cam/</loc>
+<loc>https://skipthegame.live/</loc>
 </url>
 <url>
-<loc>https://SKIPTHEGAMES.cam/blogs</loc>
+<loc>https://skipthegame.live/blogs</loc>
 </url>
 <url>
-<loc>https://SKIPTHEGAMES.cam/login</loc>
+<loc>https://skipthegame.live/login</loc>
 
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/register</loc>
+  <loc>https://skipthegame.live/register</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Auburn</loc>
+  <loc>https://skipthegame.live/Auburn</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Birmingham</loc>
+  <loc>https://skipthegame.live/Birmingham</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dothan</loc>
+  <loc>https://skipthegame.live/Dothan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Gadsden</loc>
+  <loc>https://skipthegame.live/Gadsden</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Huntsville</loc>
+  <loc>https://skipthegame.live/Huntsville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mobile</loc>
+  <loc>https://skipthegame.live/Mobile</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Montgomery</loc>
+  <loc>https://skipthegame.live/Montgomery</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Muscle%20Shoals</loc>
+  <loc>https://skipthegame.live/Muscle%20Shoals</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tuscaloosa</loc>
+  <loc>https://skipthegame.live/Tuscaloosa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Anchorage</loc>
+  <loc>https://skipthegame.live/Anchorage</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fairbanks</loc>
+  <loc>https://skipthegame.live/Fairbanks</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Juneau</loc>
+  <loc>https://skipthegame.live/Juneau</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kenai%20Peninsula</loc>
+  <loc>https://skipthegame.live/Kenai%20Peninsula</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Flagstaff/Sedona</loc>
+  <loc>https://skipthegame.live/Flagstaff/Sedona</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mohave%20County</loc>
+  <loc>https://skipthegame.live/Mohave%20County</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Phoenix</loc>
+  <loc>https://skipthegame.live/Phoenix</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Prescott</loc>
+  <loc>https://skipthegame.live/Prescott</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Show%20Low</loc>
+  <loc>https://skipthegame.live/Show%20Low</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sierra%20Vista</loc>
+  <loc>https://skipthegame.live/Sierra%20Vista</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tucson</loc>
+  <loc>https://skipthegame.live/Tucson</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Yuma</loc>
+  <loc>https://skipthegame.live/Yuma</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fayetteville</loc>
+  <loc>https://skipthegame.live/Fayetteville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fort%20Smith</loc>
+  <loc>https://skipthegame.live/Fort%20Smith</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Jonesboro</loc>
+  <loc>https://skipthegame.live/Jonesboro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Little%20Rock</loc>
+  <loc>https://skipthegame.live/Little%20Rock</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bakersfield</loc>
+  <loc>https://skipthegame.live/Bakersfield</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chico</loc>
+  <loc>https://skipthegame.live/Chico</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fresno</loc>
+  <loc>https://skipthegame.live/Fresno</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Humboldt%20County</loc>
+  <loc>https://skipthegame.live/Humboldt%20County</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Imperial%20County</loc>
+  <loc>https://skipthegame.live/Imperial%20County</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Inland%20Empire</loc>
+  <loc>https://skipthegame.live/Inland%20Empire</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Long%20Beach</loc>
+  <loc>https://skipthegame.live/Long%20Beach</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Los%20Angeles</loc>
+  <loc>https://skipthegame.live/Los%20Angeles</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mendocino</loc>
+  <loc>https://skipthegame.live/Mendocino</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Merced</loc>
+  <loc>https://skipthegame.live/Merced</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Modesto</loc>
+  <loc>https://skipthegame.live/Modesto</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Monterey</loc>
+  <loc>https://skipthegame.live/Monterey</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/North%20Bay</loc>
+  <loc>https://skipthegame.live/North%20Bay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oakland/East%20Bay</loc>
+  <loc>https://skipthegame.live/Oakland/East%20Bay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Orange%20County</loc>
+  <loc>https://skipthegame.live/Orange%20County</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Palm%20Springs</loc>
+  <loc>https://skipthegame.live/Palm%20Springs</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Palmdale/Lancaster</loc>
+  <loc>https://skipthegame.live/Palmdale/Lancaster</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Palo%20Alto</loc>
+  <loc>https://skipthegame.live/Palo%20Alto</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Redding</loc>
+  <loc>https://skipthegame.live/Redding</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sacramento</loc>
+  <loc>https://skipthegame.live/Sacramento</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Diego</loc>
+  <loc>https://skipthegame.live/San%20Diego</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Fernando%20Valley</loc>
+  <loc>https://skipthegame.live/San%20Fernando%20Valley</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Francisco</loc>
+  <loc>https://skipthegame.live/San%20Francisco</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Gabriel%20Valley</loc>
+  <loc>https://skipthegame.live/San%20Gabriel%20Valley</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Jose</loc>
+  <loc>https://skipthegame.live/San%20Jose</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Luis%20Obispo</loc>
+  <loc>https://skipthegame.live/San%20Luis%20Obispo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Mateo</loc>
+  <loc>https://skipthegame.live/San%20Mateo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santa%20Barbara</loc>
+  <loc>https://skipthegame.live/Santa%20Barbara</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cruz</loc>
+  <loc>https://skipthegame.live/Cruz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santa%20Maria</loc>
+  <loc>https://skipthegame.live/Santa%20Maria</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Siskiyou</loc>
+  <loc>https://skipthegame.live/Siskiyou</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Stockton</loc>
+  <loc>https://skipthegame.live/Stockton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Susanville</loc>
+  <loc>https://skipthegame.live/Susanville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ventura</loc>
+  <loc>https://skipthegame.live/Ventura</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Visalia</loc>
+  <loc>https://skipthegame.live/Visalia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Boulder</loc>
+  <loc>https://skipthegame.live/Boulder</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Colorado%20Springs</loc>
+  <loc>https://skipthegame.live/Colorado%20Springs</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Denver</loc>
+  <loc>https://skipthegame.live/Denver</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fort%20Collins</loc>
+  <loc>https://skipthegame.live/Fort%20Collins</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pueblo</loc>
+  <loc>https://skipthegame.live/Pueblo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rockies</loc>
+  <loc>https://skipthegame.live/Rockies</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Western%20Slope</loc>
+  <loc>https://skipthegame.live/Western%20Slope</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bridgeport</loc>
+  <loc>https://skipthegame.live/Bridgeport</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eastern%20Connecticut</loc>
+  <loc>https://skipthegame.live/Eastern%20Connecticut</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hartford</loc>
+  <loc>https://skipthegame.live/Hartford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/New%20Haven</loc>
+  <loc>https://skipthegame.live/New%20Haven</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Northwest%20Connecticut</loc>
+  <loc>https://skipthegame.live/Northwest%20Connecticut</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Delaware</loc>
+  <loc>https://skipthegame.live/Delaware</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Washington%20DC</loc>
+  <loc>https://skipthegame.live/Washington%20DC</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Daytona</loc>
+  <loc>https://skipthegame.live/Daytona</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fort%20Lauderdale</loc>
+  <loc>https://skipthegame.live/Fort%20Lauderdale</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fort%20Myers</loc>
+  <loc>https://skipthegame.live/Fort%20Myers</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Gainesville</loc>
+  <loc>https://skipthegame.live/Gainesville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Jacksonville</loc>
+  <loc>https://skipthegame.live/Jacksonville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Keys</loc>
+  <loc>https://skipthegame.live/Keys</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lakeland</loc>
+  <loc>https://skipthegame.live/Lakeland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Miami</loc>
+  <loc>https://skipthegame.live/Miami</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ocala</loc>
+  <loc>https://skipthegame.live/Ocala</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Okaloosa</loc>
+  <loc>https://skipthegame.live/Okaloosa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Orlando</loc>
+  <loc>https://skipthegame.live/Orlando</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Palm%20Bay</loc>
+  <loc>https://skipthegame.live/Palm%20Bay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Panama%20City</loc>
+  <loc>https://skipthegame.live/Panama%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pensacola</loc>
+  <loc>https://skipthegame.live/Pensacola</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sarasota/Bradenton</loc>
+  <loc>https://skipthegame.live/Sarasota/Bradenton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Space%20Coast</loc>
+  <loc>https://skipthegame.live/Space%20Coast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St.%20Augustine</loc>
+  <loc>https://skipthegame.live/St.%20Augustine</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tallahassee</loc>
+  <loc>https://skipthegame.live/Tallahassee</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tampa</loc>
+  <loc>https://skipthegame.live/Tampa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Treasure%20Coast</loc>
+  <loc>https://skipthegame.live/Treasure%20Coast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/West%20Palm%20Beach</loc>
+  <loc>https://skipthegame.live/West%20Palm%20Beach</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Albany</loc>
+  <loc>https://skipthegame.live/Albany</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Athens</loc>
+  <loc>https://skipthegame.live/Athens</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Atlanta</loc>
+  <loc>https://skipthegame.live/Atlanta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Augusta</loc>
+  <loc>https://skipthegame.live/Augusta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brunswick</loc>
+  <loc>https://skipthegame.live/Brunswick</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Columbus</loc>
+  <loc>https://skipthegame.live/Columbus</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Macon</loc>
+  <loc>https://skipthegame.live/Macon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Northwest%20Georgia</loc>
+  <loc>https://skipthegame.live/Northwest%20Georgia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Savannah</loc>
+  <loc>https://skipthegame.live/Savannah</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Statesboro</loc>
+  <loc>https://skipthegame.live/Statesboro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Valdosta</loc>
+  <loc>https://skipthegame.live/Valdosta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hawaii</loc>
+  <loc>https://skipthegame.live/Hawaii</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Boise</loc>
+  <loc>https://skipthegame.live/Boise</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/East%20Idaho</loc>
+  <loc>https://skipthegame.live/East%20Idaho</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lewiston</loc>
+  <loc>https://skipthegame.live/Lewiston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Twin%20Falls</loc>
+  <loc>https://skipthegame.live/Twin%20Falls</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Carbondale</loc>
+  <loc>https://skipthegame.live/Carbondale</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chambana</loc>
+  <loc>https://skipthegame.live/Chambana</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chicago</loc>
+  <loc>https://skipthegame.live/Chicago</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Decatur</loc>
+  <loc>https://skipthegame.live/Decatur</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/La%20Salle%20County</loc>
+  <loc>https://skipthegame.live/La%20Salle%20County</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mattoon</loc>
+  <loc>https://skipthegame.live/Mattoon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Peoria</loc>
+  <loc>https://skipthegame.live/Peoria</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rockford</loc>
+  <loc>https://skipthegame.live/Rockford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Springfield</loc>
+  <loc>https://skipthegame.live/Springfield</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Western%20Illinois</loc>
+  <loc>https://skipthegame.live/Western%20Illinois</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bloomington</loc>
+  <loc>https://skipthegame.live/Bloomington</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Evansville</loc>
+  <loc>https://skipthegame.live/Evansville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ft%20Wayne</loc>
+  <loc>https://skipthegame.live/Ft%20Wayne</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Indianapolis</loc>
+  <loc>https://skipthegame.live/Indianapolis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kokomo</loc>
+  <loc>https://skipthegame.live/Kokomo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lafayette</loc>
+  <loc>https://skipthegame.live/Lafayette</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Muncie</loc>
+  <loc>https://skipthegame.live/Muncie</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Richmond</loc>
+  <loc>https://skipthegame.live/Richmond</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/South%20Bend</loc>
+  <loc>https://skipthegame.live/South%20Bend</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Terre%20Haute</loc>
+  <loc>https://skipthegame.live/Terre%20Haute</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ames</loc>
+  <loc>https://skipthegame.live/Ames</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cedar%20Rapids</loc>
+  <loc>https://skipthegame.live/Cedar%20Rapids</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Desmoines</loc>
+  <loc>https://skipthegame.live/Desmoines</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dubuque</loc>
+  <loc>https://skipthegame.live/Dubuque</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fort%20Dodge</loc>
+  <loc>https://skipthegame.live/Fort%20Dodge</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Iowa%20City</loc>
+  <loc>https://skipthegame.live/Iowa%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mason%20City</loc>
+  <loc>https://skipthegame.live/Mason%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Quad%20Cities</loc>
+  <loc>https://skipthegame.live/Quad%20Cities</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sioux%20City</loc>
+  <loc>https://skipthegame.live/Sioux%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Southeast%20Iowa</loc>
+  <loc>https://skipthegame.live/Southeast%20Iowa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Waterloo</loc>
+  <loc>https://skipthegame.live/Waterloo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lawrence</loc>
+  <loc>https://skipthegame.live/Lawrence</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Manhattan</loc>
+  <loc>https://skipthegame.live/Manhattan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Salina</loc>
+  <loc>https://skipthegame.live/Salina</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Topeka</loc>
+  <loc>https://skipthegame.live/Topeka</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wichita</loc>
+  <loc>https://skipthegame.live/Wichita</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bowling%20Green</loc>
+  <loc>https://skipthegame.live/Bowling%20Green</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eastern%20Kentucky</loc>
+  <loc>https://skipthegame.live/Eastern%20Kentucky</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lexington</loc>
+  <loc>https://skipthegame.live/Lexington</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Louisville</loc>
+  <loc>https://skipthegame.live/Louisville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Owensboro</loc>
+  <loc>https://skipthegame.live/Owensboro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Western%20Kentucky</loc>
+  <loc>https://skipthegame.live/Western%20Kentucky</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Alexandria</loc>
+  <loc>https://skipthegame.live/Alexandria</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Baton%20Rouge</loc>
+  <loc>https://skipthegame.live/Baton%20Rouge</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Houma</loc>
+  <loc>https://skipthegame.live/Houma</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lake%20Charles</loc>
+  <loc>https://skipthegame.live/Lake%20Charles</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Monroe</loc>
+  <loc>https://skipthegame.live/Monroe</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/New%20Orleans</loc>
+  <loc>https://skipthegame.live/New%20Orleans</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Shreveport</loc>
+  <loc>https://skipthegame.live/Shreveport</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Maine</loc>
+  <loc>https://skipthegame.live/Maine</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Annapolis</loc>
+  <loc>https://skipthegame.live/Annapolis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Baltimore</loc>
+  <loc>https://skipthegame.live/Baltimore</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cumberland%20Valley</loc>
+  <loc>https://skipthegame.live/Cumberland%20Valley</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eastern%20Shore</loc>
+  <loc>https://skipthegame.live/Eastern%20Shore</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Frederick</loc>
+  <loc>https://skipthegame.live/Frederick</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Western%20Maryland</loc>
+  <loc>https://skipthegame.live/Western%20Maryland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Boston</loc>
+  <loc>https://skipthegame.live/Boston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brockton</loc>
+  <loc>https://skipthegame.live/Brockton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cape%20Cod</loc>
+  <loc>https://skipthegame.live/Cape%20Cod</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lowell</loc>
+  <loc>https://skipthegame.live/Lowell</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/South%20Coast</loc>
+  <loc>https://skipthegame.live/South%20Coast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Worcester</loc>
+  <loc>https://skipthegame.live/Worcester</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ann%20Arbor</loc>
+  <loc>https://skipthegame.live/Ann%20Arbor</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Battle%20Creek</loc>
+  <loc>https://skipthegame.live/Battle%20Creek</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Central%20Michigan</loc>
+  <loc>https://skipthegame.live/Central%20Michigan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Detroit</loc>
+  <loc>https://skipthegame.live/Detroit</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Flint</loc>
+  <loc>https://skipthegame.live/Flint</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Grand%20Rapids</loc>
+  <loc>https://skipthegame.live/Grand%20Rapids</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Holland</loc>
+  <loc>https://skipthegame.live/Holland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Jackson</loc>
+  <loc>https://skipthegame.live/Jackson</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kalamazoo</loc>
+  <loc>https://skipthegame.live/Kalamazoo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lansing</loc>
+  <loc>https://skipthegame.live/Lansing</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Muskegon</loc>
+  <loc>https://skipthegame.live/Muskegon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Northern%20Michigan</loc>
+  <loc>https://skipthegame.live/Northern%20Michigan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Port%20Huron</loc>
+  <loc>https://skipthegame.live/Port%20Huron</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Saginaw</loc>
+  <loc>https://skipthegame.live/Saginaw</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Southwest%20Michigan</loc>
+  <loc>https://skipthegame.live/Southwest%20Michigan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Upper%20Peninsula</loc>
+  <loc>https://skipthegame.live/Upper%20Peninsula</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bemidji</loc>
+  <loc>https://skipthegame.live/Bemidji</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brainerd</loc>
+  <loc>https://skipthegame.live/Brainerd</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Duluth</loc>
+  <loc>https://skipthegame.live/Duluth</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mankato</loc>
+  <loc>https://skipthegame.live/Mankato</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Minneapolis</loc>
+  <loc>https://skipthegame.live/Minneapolis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rochester</loc>
+  <loc>https://skipthegame.live/Rochester</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St.%20Cloud</loc>
+  <loc>https://skipthegame.live/St.%20Cloud</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Biloxi</loc>
+  <loc>https://skipthegame.live/Biloxi</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hattiesburg</loc>
+  <loc>https://skipthegame.live/Hattiesburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Meridian</loc>
+  <loc>https://skipthegame.live/Meridian</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/North%20Mississippi</loc>
+  <loc>https://skipthegame.live/North%20Mississippi</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Southwest%20Mississippi</loc>
+  <loc>https://skipthegame.live/Southwest%20Mississippi</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Columbia</loc>
+  <loc>https://skipthegame.live/Columbia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Joplin</loc>
+  <loc>https://skipthegame.live/Joplin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kansas%20City</loc>
+  <loc>https://skipthegame.live/Kansas%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kirksville</loc>
+  <loc>https://skipthegame.live/Kirksville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lake%20Of%20The%20Ozarks</loc>
+  <loc>https://skipthegame.live/Lake%20Of%20The%20Ozarks</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Southeast%20Missouri</loc>
+  <loc>https://skipthegame.live/Southeast%20Missouri</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St%20Joseph</loc>
+  <loc>https://skipthegame.live/St%20Joseph</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St.%20Louis</loc>
+  <loc>https://skipthegame.live/St.%20Louis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Billings</loc>
+  <loc>https://skipthegame.live/Billings</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bozeman</loc>
+  <loc>https://skipthegame.live/Bozeman</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Butte</loc>
+  <loc>https://skipthegame.live/Butte</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Great%20Falls</loc>
+  <loc>https://skipthegame.live/Great%20Falls</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Helena</loc>
+  <loc>https://skipthegame.live/Helena</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kalispell</loc>
+  <loc>https://skipthegame.live/Kalispell</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Missoula</loc>
+  <loc>https://skipthegame.live/Missoula</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Grand%20Island</loc>
+  <loc>https://skipthegame.live/Grand%20Island</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lincoln</loc>
+  <loc>https://skipthegame.live/Lincoln</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/North%20Platte</loc>
+  <loc>https://skipthegame.live/North%20Platte</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Omaha</loc>
+  <loc>https://skipthegame.live/Omaha</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Scottsbluff</loc>
+  <loc>https://skipthegame.live/Scottsbluff</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Elko</loc>
+  <loc>https://skipthegame.live/Elko</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Las%20Vegas</loc>
+  <loc>https://skipthegame.live/Las%20Vegas</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Reno</loc>
+  <loc>https://skipthegame.live/Reno</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/New%20Hampshire</loc>
+  <loc>https://skipthegame.live/New%20Hampshire</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Central%20Jersey</loc>
+  <loc>https://skipthegame.live/Central%20Jersey</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Jersey%20Shore</loc>
+  <loc>https://skipthegame.live/Jersey%20Shore</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lakewood</loc>
+  <loc>https://skipthegame.live/Lakewood</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/North%20Jersey</loc>
+  <loc>https://skipthegame.live/North%20Jersey</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/South%20Jersey</loc>
+  <loc>https://skipthegame.live/South%20Jersey</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Albuquerque</loc>
+  <loc>https://skipthegame.live/Albuquerque</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Clovis</loc>
+  <loc>https://skipthegame.live/Clovis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Farmington</loc>
+  <loc>https://skipthegame.live/Farmington</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Las%20Cruces</loc>
+  <loc>https://skipthegame.live/Las%20Cruces</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Roswell</loc>
+  <loc>https://skipthegame.live/Roswell</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santa%20Fe</loc>
+  <loc>https://skipthegame.live/Santa%20Fe</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Binghamton</loc>
+  <loc>https://skipthegame.live/Binghamton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bronx</loc>
+  <loc>https://skipthegame.live/Bronx</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brooklyn</loc>
+  <loc>https://skipthegame.live/Brooklyn</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Buffalo</loc>
+  <loc>https://skipthegame.live/Buffalo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Catskills</loc>
+  <loc>https://skipthegame.live/Catskills</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chautauqua</loc>
+  <loc>https://skipthegame.live/Chautauqua</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Elmira</loc>
+  <loc>https://skipthegame.live/Elmira</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fairfield</loc>
+  <loc>https://skipthegame.live/Fairfield</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Finger%20Lakes</loc>
+  <loc>https://skipthegame.live/Finger%20Lakes</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Glens%20Falls</loc>
+  <loc>https://skipthegame.live/Glens%20Falls</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hudson%20Valley</loc>
+  <loc>https://skipthegame.live/Hudson%20Valley</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ithaca</loc>
+  <loc>https://skipthegame.live/Ithaca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Long%20Island</loc>
+  <loc>https://skipthegame.live/Long%20Island</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/New%20York</loc>
+  <loc>https://skipthegame.live/New%20York</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oneonta</loc>
+  <loc>https://skipthegame.live/Oneonta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Plattsburgh</loc>
+  <loc>https://skipthegame.live/Plattsburgh</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Potsdam</loc>
+  <loc>https://skipthegame.live/Potsdam</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Queens</loc>
+  <loc>https://skipthegame.live/Queens</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Staten%20Island</loc>
+  <loc>https://skipthegame.live/Staten%20Island</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Syracuse</loc>
+  <loc>https://skipthegame.live/Syracuse</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Twin%20Tiers</loc>
+  <loc>https://skipthegame.live/Twin%20Tiers</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Utica</loc>
+  <loc>https://skipthegame.live/Utica</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Watertown</loc>
+  <loc>https://skipthegame.live/Watertown</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Westchester</loc>
+  <loc>https://skipthegame.live/Westchester</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Asheville</loc>
+  <loc>https://skipthegame.live/Asheville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Boone</loc>
+  <loc>https://skipthegame.live/Boone</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Charlotte</loc>
+  <loc>https://skipthegame.live/Charlotte</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eastern</loc>
+  <loc>https://skipthegame.live/Eastern</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Greensboro</loc>
+  <loc>https://skipthegame.live/Greensboro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hickory</loc>
+  <loc>https://skipthegame.live/Hickory</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/High%20Point</loc>
+  <loc>https://skipthegame.live/High%20Point</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Outer%20Banks</loc>
+  <loc>https://skipthegame.live/Outer%20Banks</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Raleigh-Durham</loc>
+  <loc>https://skipthegame.live/Raleigh-Durham</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wilmington</loc>
+  <loc>https://skipthegame.live/Wilmington</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Winston</loc>
+  <loc>https://skipthegame.live/Winston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bismarck</loc>
+  <loc>https://skipthegame.live/Bismarck</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fargo</loc>
+  <loc>https://skipthegame.live/Fargo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Grand%20Forks</loc>
+  <loc>https://skipthegame.live/Grand%20Forks</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Minot</loc>
+  <loc>https://skipthegame.live/Minot</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Akron-Canton</loc>
+  <loc>https://skipthegame.live/Akron-Canton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ashtabula</loc>
+  <loc>https://skipthegame.live/Ashtabula</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chillicothe</loc>
+  <loc>https://skipthegame.live/Chillicothe</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cincinnati</loc>
+  <loc>https://skipthegame.live/Cincinnati</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cleveland</loc>
+  <loc>https://skipthegame.live/Cleveland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dayton</loc>
+  <loc>https://skipthegame.live/Dayton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Huntington</loc>
+  <loc>https://skipthegame.live/Huntington</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lima-Findlay</loc>
+  <loc>https://skipthegame.live/Lima-Findlay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mansfield</loc>
+  <loc>https://skipthegame.live/Mansfield</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sandusky</loc>
+  <loc>https://skipthegame.live/Sandusky</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Toledo</loc>
+  <loc>https://skipthegame.live/Toledo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tuscarawas%20County</loc>
+  <loc>https://skipthegame.live/Tuscarawas%20County</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Youngstown</loc>
+  <loc>https://skipthegame.live/Youngstown</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cambridge</loc>
+  <loc>https://skipthegame.live/Cambridge</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lawton</loc>
+  <loc>https://skipthegame.live/Lawton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Norman</loc>
+  <loc>https://skipthegame.live/Norman</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oklahoma%20City</loc>
+  <loc>https://skipthegame.live/Oklahoma%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Stillwater</loc>
+  <loc>https://skipthegame.live/Stillwater</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tulsa</loc>
+  <loc>https://skipthegame.live/Tulsa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bend</loc>
+  <loc>https://skipthegame.live/Bend</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Corvallis</loc>
+  <loc>https://skipthegame.live/Corvallis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/East%20Oregon</loc>
+  <loc>https://skipthegame.live/East%20Oregon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eugene</loc>
+  <loc>https://skipthegame.live/Eugene</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Klamath%20Falls</loc>
+  <loc>https://skipthegame.live/Klamath%20Falls</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Medford</loc>
+  <loc>https://skipthegame.live/Medford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oregon%20Coast</loc>
+  <loc>https://skipthegame.live/Oregon%20Coast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Portland</loc>
+  <loc>https://skipthegame.live/Portland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Roseburg</loc>
+  <loc>https://skipthegame.live/Roseburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Salem</loc>
+  <loc>https://skipthegame.live/Salem</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Allentown</loc>
+  <loc>https://skipthegame.live/Allentown</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Altoona</loc>
+  <loc>https://skipthegame.live/Altoona</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chambersburg</loc>
+  <loc>https://skipthegame.live/Chambersburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Erie</loc>
+  <loc>https://skipthegame.live/Erie</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Harrisburg</loc>
+  <loc>https://skipthegame.live/Harrisburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lancaster</loc>
+  <loc>https://skipthegame.live/Lancaster</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Meadville</loc>
+  <loc>https://skipthegame.live/Meadville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Penn%20State</loc>
+  <loc>https://skipthegame.live/Penn%20State</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Philadelphia</loc>
+  <loc>https://skipthegame.live/Philadelphia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pittsburgh</loc>
+  <loc>https://skipthegame.live/Pittsburgh</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Poconos</loc>
+  <loc>https://skipthegame.live/Poconos</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Reading</loc>
+  <loc>https://skipthegame.live/Reading</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Scranton</loc>
+  <loc>https://skipthegame.live/Scranton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Williamsport</loc>
+  <loc>https://skipthegame.live/Williamsport</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/York</loc>
+  <loc>https://skipthegame.live/York</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Providence</loc>
+  <loc>https://skipthegame.live/Providence</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Charleston</loc>
+  <loc>https://skipthegame.live/Charleston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Florence</loc>
+  <loc>https://skipthegame.live/Florence</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Greenville</loc>
+  <loc>https://skipthegame.live/Greenville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hilton%20Head</loc>
+  <loc>https://skipthegame.live/Hilton%20Head</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Myrtle%20Beach</loc>
+  <loc>https://skipthegame.live/Myrtle%20Beach</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Aberdeen</loc>
+  <loc>https://skipthegame.live/Aberdeen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pierre</loc>
+  <loc>https://skipthegame.live/Pierre</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rapid%20City</loc>
+  <loc>https://skipthegame.live/Rapid%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sioux%20Falls</loc>
+  <loc>https://skipthegame.live/Sioux%20Falls</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chattanooga</loc>
+  <loc>https://skipthegame.live/Chattanooga</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Clarksville</loc>
+  <loc>https://skipthegame.live/Clarksville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cookeville</loc>
+  <loc>https://skipthegame.live/Cookeville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Johnson%20City</loc>
+  <loc>https://skipthegame.live/Johnson%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Knoxville</loc>
+  <loc>https://skipthegame.live/Knoxville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Memphis</loc>
+  <loc>https://skipthegame.live/Memphis</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nashville</loc>
+  <loc>https://skipthegame.live/Nashville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tri-Cities</loc>
+  <loc>https://skipthegame.live/Tri-Cities</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Abilene</loc>
+  <loc>https://skipthegame.live/Abilene</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Amarillo</loc>
+  <loc>https://skipthegame.live/Amarillo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Austin</loc>
+  <loc>https://skipthegame.live/Austin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Beaumont</loc>
+  <loc>https://skipthegame.live/Beaumont</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brownsville</loc>
+  <loc>https://skipthegame.live/Brownsville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/College%20Station</loc>
+  <loc>https://skipthegame.live/College%20Station</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Corpus%20Christi</loc>
+  <loc>https://skipthegame.live/Corpus%20Christi</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dallas</loc>
+  <loc>https://skipthegame.live/Dallas</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Del%20Rio</loc>
+  <loc>https://skipthegame.live/Del%20Rio</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Denton</loc>
+  <loc>https://skipthegame.live/Denton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/El%20Paso</loc>
+  <loc>https://skipthegame.live/El%20Paso</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fort%20Worth</loc>
+  <loc>https://skipthegame.live/Fort%20Worth</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Galveston</loc>
+  <loc>https://skipthegame.live/Galveston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Houston</loc>
+  <loc>https://skipthegame.live/Houston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Killeen</loc>
+  <loc>https://skipthegame.live/Killeen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Laredo</loc>
+  <loc>https://skipthegame.live/Laredo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lubbock</loc>
+  <loc>https://skipthegame.live/Lubbock</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mcallen</loc>
+  <loc>https://skipthegame.live/Mcallen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Odessa</loc>
+  <loc>https://skipthegame.live/Odessa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Antonio</loc>
+  <loc>https://skipthegame.live/San%20Antonio</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Marcos</loc>
+  <loc>https://skipthegame.live/San%20Marcos</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Texarkana</loc>
+  <loc>https://skipthegame.live/Texarkana</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Texoma</loc>
+  <loc>https://skipthegame.live/Texoma</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tyler</loc>
+  <loc>https://skipthegame.live/Tyler</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Victoria</loc>
+  <loc>https://skipthegame.live/Victoria</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Waco</loc>
+  <loc>https://skipthegame.live/Waco</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wichita%20Falls</loc>
+  <loc>https://skipthegame.live/Wichita%20Falls</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Logan</loc>
+  <loc>https://skipthegame.live/Logan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ogden</loc>
+  <loc>https://skipthegame.live/Ogden</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Provo</loc>
+  <loc>https://skipthegame.live/Provo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Salt%20Lake%20City</loc>
+  <loc>https://skipthegame.live/Salt%20Lake%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St.%20George</loc>
+  <loc>https://skipthegame.live/St.%20George</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Vermont</loc>
+  <loc>https://skipthegame.live/Vermont</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Charlottesville</loc>
+  <loc>https://skipthegame.live/Charlottesville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Danville</loc>
+  <loc>https://skipthegame.live/Danville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fredericksburg</loc>
+  <loc>https://skipthegame.live/Fredericksburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Harrisonburg</loc>
+  <loc>https://skipthegame.live/Harrisonburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lynchburg</loc>
+  <loc>https://skipthegame.live/Lynchburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/New%20River%20Valley</loc>
+  <loc>https://skipthegame.live/New%20River%20Valley</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Roanoke</loc>
+  <loc>https://skipthegame.live/Roanoke</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Southwest%20Virginia</loc>
+  <loc>https://skipthegame.live/Southwest%20Virginia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Virginia%20Beach</loc>
+  <loc>https://skipthegame.live/Virginia%20Beach</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bellingham</loc>
+  <loc>https://skipthegame.live/Bellingham</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Moses%20Lake</loc>
+  <loc>https://skipthegame.live/Moses%20Lake</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Olympia</loc>
+  <loc>https://skipthegame.live/Olympia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pullman</loc>
+  <loc>https://skipthegame.live/Pullman</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Seattle</loc>
+  <loc>https://skipthegame.live/Seattle</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Spokane</loc>
+  <loc>https://skipthegame.live/Spokane</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tacoma</loc>
+  <loc>https://skipthegame.live/Tacoma</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wenatchee</loc>
+  <loc>https://skipthegame.live/Wenatchee</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Yakima</loc>
+  <loc>https://skipthegame.live/Yakima</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Morgantown</loc>
+  <loc>https://skipthegame.live/Morgantown</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Parkersburg</loc>
+  <loc>https://skipthegame.live/Parkersburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Southern%20West%20Virginia</loc>
+  <loc>https://skipthegame.live/Southern%20West%20Virginia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wheeling</loc>
+  <loc>https://skipthegame.live/Wheeling</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Appleton</loc>
+  <loc>https://skipthegame.live/Appleton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eau%20Claire</loc>
+  <loc>https://skipthegame.live/Eau%20Claire</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Green%20Bay</loc>
+  <loc>https://skipthegame.live/Green%20Bay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Janesville</loc>
+  <loc>https://skipthegame.live/Janesville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/La%20Crosse</loc>
+  <loc>https://skipthegame.live/La%20Crosse</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Madison</loc>
+  <loc>https://skipthegame.live/Madison</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Milwaukee</loc>
+  <loc>https://skipthegame.live/Milwaukee</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Racine</loc>
+  <loc>https://skipthegame.live/Racine</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sheboygan</loc>
+  <loc>https://skipthegame.live/Sheboygan</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wausau</loc>
+  <loc>https://skipthegame.live/Wausau</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wyoming</loc>
+  <loc>https://skipthegame.live/Wyoming</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Calgary</loc>
+  <loc>https://skipthegame.live/Calgary</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Edmonton</loc>
+  <loc>https://skipthegame.live/Edmonton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ft%20Mcmurray</loc>
+  <loc>https://skipthegame.live/Ft%20Mcmurray</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Grande%20Prairie</loc>
+  <loc>https://skipthegame.live/Grande%20Prairie</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lethbridge</loc>
+  <loc>https://skipthegame.live/Lethbridge</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Medicine%20Hat</loc>
+  <loc>https://skipthegame.live/Medicine%20Hat</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Red%20Deer</loc>
+  <loc>https://skipthegame.live/Red%20Deer</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St.%20Albert</loc>
+  <loc>https://skipthegame.live/St.%20Albert</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Abbotsford</loc>
+  <loc>https://skipthegame.live/Abbotsford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cariboo</loc>
+  <loc>https://skipthegame.live/Cariboo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Comox%20Valley</loc>
+  <loc>https://skipthegame.live/Comox%20Valley</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cranbrook</loc>
+  <loc>https://skipthegame.live/Cranbrook</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kamloops</loc>
+  <loc>https://skipthegame.live/Kamloops</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kelowna</loc>
+  <loc>https://skipthegame.live/Kelowna</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nanaimo</loc>
+  <loc>https://skipthegame.live/Nanaimo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Peace%20River</loc>
+  <loc>https://skipthegame.live/Peace%20River</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Prince%20George</loc>
+  <loc>https://skipthegame.live/Prince%20George</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Skeena</loc>
+  <loc>https://skipthegame.live/Skeena</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sunshine%20Coast</loc>
+  <loc>https://skipthegame.live/Sunshine%20Coast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Vancouver</loc>
+  <loc>https://skipthegame.live/Vancouver</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Whistler</loc>
+  <loc>https://skipthegame.live/Whistler</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brandon</loc>
+  <loc>https://skipthegame.live/Brandon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Winnipeg</loc>
+  <loc>https://skipthegame.live/Winnipeg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fredericton</loc>
+  <loc>https://skipthegame.live/Fredericton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Moncton</loc>
+  <loc>https://skipthegame.live/Moncton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/St.%20John</loc>
+  <loc>https://skipthegame.live/St.%20John</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Newfoundland</loc>
+  <loc>https://skipthegame.live/Newfoundland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Labrador</loc>
+  <loc>https://skipthegame.live/Labrador</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Northwest</loc>
+  <loc>https://skipthegame.live/Northwest</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Territories</loc>
+  <loc>https://skipthegame.live/Territories</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nova%20Scotia</loc>
+  <loc>https://skipthegame.live/Nova%20Scotia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Barrie</loc>
+  <loc>https://skipthegame.live/Barrie</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Belleville</loc>
+  <loc>https://skipthegame.live/Belleville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brantford</loc>
+  <loc>https://skipthegame.live/Brantford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chatham</loc>
+  <loc>https://skipthegame.live/Chatham</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cornwall</loc>
+  <loc>https://skipthegame.live/Cornwall</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Guelph</loc>
+  <loc>https://skipthegame.live/Guelph</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hamilton</loc>
+  <loc>https://skipthegame.live/Hamilton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kingston</loc>
+  <loc>https://skipthegame.live/Kingston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kitchener</loc>
+  <loc>https://skipthegame.live/Kitchener</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/London</loc>
+  <loc>https://skipthegame.live/London</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Niagara</loc>
+  <loc>https://skipthegame.live/Niagara</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ottawa</loc>
+  <loc>https://skipthegame.live/Ottawa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Owen%20Sound</loc>
+  <loc>https://skipthegame.live/Owen%20Sound</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Peterborough</loc>
+  <loc>https://skipthegame.live/Peterborough</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sarnia</loc>
+  <loc>https://skipthegame.live/Sarnia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sault%20Ste%20Marie</loc>
+  <loc>https://skipthegame.live/Sault%20Ste%20Marie</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sudbury</loc>
+  <loc>https://skipthegame.live/Sudbury</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Thunder%20Bay</loc>
+  <loc>https://skipthegame.live/Thunder%20Bay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Toronto</loc>
+  <loc>https://skipthegame.live/Toronto</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Windsor</loc>
+  <loc>https://skipthegame.live/Windsor</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Montreal</loc>
+  <loc>https://skipthegame.live/Montreal</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Quebec%20City</loc>
+  <loc>https://skipthegame.live/Quebec%20City</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Saguenay</loc>
+  <loc>https://skipthegame.live/Saguenay</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sherbrooke</loc>
+  <loc>https://skipthegame.live/Sherbrooke</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Trois-Rivieres</loc>
+  <loc>https://skipthegame.live/Trois-Rivieres</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Prince%20Albert</loc>
+  <loc>https://skipthegame.live/Prince%20Albert</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Regina</loc>
+  <loc>https://skipthegame.live/Regina</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Saskatoon</loc>
+  <loc>https://skipthegame.live/Saskatoon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Yukon</loc>
+  <loc>https://skipthegame.live/Yukon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tirane</loc>
+  <loc>https://skipthegame.live/Tirane</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Graz</loc>
+  <loc>https://skipthegame.live/Graz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Innsbruck</loc>
+  <loc>https://skipthegame.live/Innsbruck</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Linz</loc>
+  <loc>https://skipthegame.live/Linz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Salzburg</loc>
+  <loc>https://skipthegame.live/Salzburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wien</loc>
+  <loc>https://skipthegame.live/Wien</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Minsk</loc>
+  <loc>https://skipthegame.live/Minsk</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Antwerp</loc>
+  <loc>https://skipthegame.live/Antwerp</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bruges</loc>
+  <loc>https://skipthegame.live/Bruges</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brussel</loc>
+  <loc>https://skipthegame.live/Brussel</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Charleroi</loc>
+  <loc>https://skipthegame.live/Charleroi</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ghent</loc>
+  <loc>https://skipthegame.live/Ghent</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Liege</loc>
+  <loc>https://skipthegame.live/Liege</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Namur</loc>
+  <loc>https://skipthegame.live/Namur</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sarajevo</loc>
+  <loc>https://skipthegame.live/Sarajevo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Balgariya</loc>
+  <loc>https://skipthegame.live/Balgariya</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Zagreb</loc>
+  <loc>https://skipthegame.live/Zagreb</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Limassol</loc>
+  <loc>https://skipthegame.live/Limassol</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nicosia</loc>
+  <loc>https://skipthegame.live/Nicosia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brno</loc>
+  <loc>https://skipthegame.live/Brno</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ceske-Budeovice</loc>
+  <loc>https://skipthegame.live/Ceske-Budeovice</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Liberec</loc>
+  <loc>https://skipthegame.live/Liberec</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Olomouc</loc>
+  <loc>https://skipthegame.live/Olomouc</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ostrava</loc>
+  <loc>https://skipthegame.live/Ostrava</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Plzen</loc>
+  <loc>https://skipthegame.live/Plzen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Praha</loc>
+  <loc>https://skipthegame.live/Praha</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Aarhus</loc>
+  <loc>https://skipthegame.live/Aarhus</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kobenhavn</loc>
+  <loc>https://skipthegame.live/Kobenhavn</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tallinn</loc>
+  <loc>https://skipthegame.live/Tallinn</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Helsinki</loc>
+  <loc>https://skipthegame.live/Helsinki</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bordeaux</loc>
+  <loc>https://skipthegame.live/Bordeaux</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bretagne</loc>
+  <loc>https://skipthegame.live/Bretagne</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Corse</loc>
+  <loc>https://skipthegame.live/Corse</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Departements-Doutre-Mer</loc>
+  <loc>https://skipthegame.live/Departements-Doutre-Mer</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Grenoble</loc>
+  <loc>https://skipthegame.live/Grenoble</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lille</loc>
+  <loc>https://skipthegame.live/Lille</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Loire</loc>
+  <loc>https://skipthegame.live/Loire</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lyon</loc>
+  <loc>https://skipthegame.live/Lyon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Marseille</loc>
+  <loc>https://skipthegame.live/Marseille</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Montpellier</loc>
+  <loc>https://skipthegame.live/Montpellier</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nantes</loc>
+  <loc>https://skipthegame.live/Nantes</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nice</loc>
+  <loc>https://skipthegame.live/Nice</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Normandie</loc>
+  <loc>https://skipthegame.live/Normandie</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Paris</loc>
+  <loc>https://skipthegame.live/Paris</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Strasbourg</loc>
+  <loc>https://skipthegame.live/Strasbourg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Toulouse</loc>
+  <loc>https://skipthegame.live/Toulouse</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Berlin</loc>
+  <loc>https://skipthegame.live/Berlin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bodensee</loc>
+  <loc>https://skipthegame.live/Bodensee</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bremen</loc>
+  <loc>https://skipthegame.live/Bremen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dortmund</loc>
+  <loc>https://skipthegame.live/Dortmund</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dresden</loc>
+  <loc>https://skipthegame.live/Dresden</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/D%C3%BCsseldorf</loc>
+  <loc>https://skipthegame.live/D%C3%BCsseldorf</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Essen</loc>
+  <loc>https://skipthegame.live/Essen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Freiburg</loc>
+  <loc>https://skipthegame.live/Freiburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hannover</loc>
+  <loc>https://skipthegame.live/Hannover</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Heidelberg</loc>
+  <loc>https://skipthegame.live/Heidelberg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kaiserslautern</loc>
+  <loc>https://skipthegame.live/Kaiserslautern</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Karlsruhe</loc>
+  <loc>https://skipthegame.live/Karlsruhe</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kiel</loc>
+  <loc>https://skipthegame.live/Kiel</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Koln</loc>
+  <loc>https://skipthegame.live/Koln</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/L%C3%BCbeck</loc>
+  <loc>https://skipthegame.live/L%C3%BCbeck</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mannheim</loc>
+  <loc>https://skipthegame.live/Mannheim</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/M%C3%BCnchen</loc>
+  <loc>https://skipthegame.live/M%C3%BCnchen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/N%C3%BCrnberg</loc>
+  <loc>https://skipthegame.live/N%C3%BCrnberg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rostock</loc>
+  <loc>https://skipthegame.live/Rostock</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Saarbr%C3%BCcken</loc>
+  <loc>https://skipthegame.live/Saarbr%C3%BCcken</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Schwerin</loc>
+  <loc>https://skipthegame.live/Schwerin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Stuttgart</loc>
+  <loc>https://skipthegame.live/Stuttgart</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Crete</loc>
+  <loc>https://skipthegame.live/Crete</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Patras</loc>
+  <loc>https://skipthegame.live/Patras</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Thessaloniki</loc>
+  <loc>https://skipthegame.live/Thessaloniki</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Budapest</loc>
+  <loc>https://skipthegame.live/Budapest</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Debrecen</loc>
+  <loc>https://skipthegame.live/Debrecen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Miskolc</loc>
+  <loc>https://skipthegame.live/Miskolc</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Szeged</loc>
+  <loc>https://skipthegame.live/Szeged</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Iceland</loc>
+  <loc>https://skipthegame.live/Iceland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cork</loc>
+  <loc>https://skipthegame.live/Cork</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Derry</loc>
+  <loc>https://skipthegame.live/Derry</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dublin</loc>
+  <loc>https://skipthegame.live/Dublin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Galway</loc>
+  <loc>https://skipthegame.live/Galway</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Limerick</loc>
+  <loc>https://skipthegame.live/Limerick</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lisburn</loc>
+  <loc>https://skipthegame.live/Lisburn</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Waterford</loc>
+  <loc>https://skipthegame.live/Waterford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bari</loc>
+  <loc>https://skipthegame.live/Bari</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bologna</loc>
+  <loc>https://skipthegame.live/Bologna</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brescia</loc>
+  <loc>https://skipthegame.live/Brescia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Calabria</loc>
+  <loc>https://skipthegame.live/Calabria</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Firenze</loc>
+  <loc>https://skipthegame.live/Firenze</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Forli-Cesena</loc>
+  <loc>https://skipthegame.live/Forli-Cesena</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Genova</loc>
+  <loc>https://skipthegame.live/Genova</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Milano</loc>
+  <loc>https://skipthegame.live/Milano</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Napoli</loc>
+  <loc>https://skipthegame.live/Napoli</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Perugia</loc>
+  <loc>https://skipthegame.live/Perugia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Roma</loc>
+  <loc>https://skipthegame.live/Roma</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sardegna</loc>
+  <loc>https://skipthegame.live/Sardegna</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sicilia</loc>
+  <loc>https://skipthegame.live/Sicilia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Torino</loc>
+  <loc>https://skipthegame.live/Torino</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Trieste</loc>
+  <loc>https://skipthegame.live/Trieste</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Venezia</loc>
+  <loc>https://skipthegame.live/Venezia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Prishtin%C3%AB</loc>
+  <loc>https://skipthegame.live/Prishtin%C3%AB</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/R%C4%ABga</loc>
+  <loc>https://skipthegame.live/R%C4%ABga</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Vilnius</loc>
+  <loc>https://skipthegame.live/Vilnius</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Luxembourg</loc>
+  <loc>https://skipthegame.live/Luxembourg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5</loc>
+  <loc>https://skipthegame.live/%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Malta</loc>
+  <loc>https://skipthegame.live/Malta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Monaco</loc>
+  <loc>https://skipthegame.live/Monaco</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Podgorica</loc>
+  <loc>https://skipthegame.live/Podgorica</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Amsterdam</loc>
+  <loc>https://skipthegame.live/Amsterdam</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Den%20Haag</loc>
+  <loc>https://skipthegame.live/Den%20Haag</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Eindhoven</loc>
+  <loc>https://skipthegame.live/Eindhoven</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Groningen</loc>
+  <loc>https://skipthegame.live/Groningen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rotterdam</loc>
+  <loc>https://skipthegame.live/Rotterdam</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Utrecht</loc>
+  <loc>https://skipthegame.live/Utrecht</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bergen</loc>
+  <loc>https://skipthegame.live/Bergen</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oslo</loc>
+  <loc>https://skipthegame.live/Oslo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bia%C5%82ystok</loc>
+  <loc>https://skipthegame.live/Bia%C5%82ystok</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bydgoszcz</loc>
+  <loc>https://skipthegame.live/Bydgoszcz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Gda%C5%84sk</loc>
+  <loc>https://skipthegame.live/Gda%C5%84sk</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Katowice</loc>
+  <loc>https://skipthegame.live/Katowice</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Krak%C3%B3w</loc>
+  <loc>https://skipthegame.live/Krak%C3%B3w</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/%C5%81%C3%B3d%C5%BA</loc>
+  <loc>https://skipthegame.live/%C5%81%C3%B3d%C5%BA</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lublin</loc>
+  <loc>https://skipthegame.live/Lublin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pozna%C5%84</loc>
+  <loc>https://skipthegame.live/Pozna%C5%84</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Szczecin</loc>
+  <loc>https://skipthegame.live/Szczecin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Warszawa</loc>
+  <loc>https://skipthegame.live/Warszawa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wroc%C5%82aw</loc>
+  <loc>https://skipthegame.live/Wroc%C5%82aw</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Braga</loc>
+  <loc>https://skipthegame.live/Braga</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Coimbra</loc>
+  <loc>https://skipthegame.live/Coimbra</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Faro-Algarve</loc>
+  <loc>https://skipthegame.live/Faro-Algarve</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lisboa</loc>
+  <loc>https://skipthegame.live/Lisboa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Madeira</loc>
+  <loc>https://skipthegame.live/Madeira</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Porto</loc>
+  <loc>https://skipthegame.live/Porto</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bra%C8%99ov</loc>
+  <loc>https://skipthegame.live/Bra%C8%99ov</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bucuresti</loc>
+  <loc>https://skipthegame.live/Bucuresti</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cluj-Napoca</loc>
+  <loc>https://skipthegame.live/Cluj-Napoca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Constan%C8%9Ba</loc>
+  <loc>https://skipthegame.live/Constan%C8%9Ba</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Craiova</loc>
+  <loc>https://skipthegame.live/Craiova</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Gala%C8%9Bi</loc>
+  <loc>https://skipthegame.live/Gala%C8%9Bi</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ia%C8%99i</loc>
+  <loc>https://skipthegame.live/Ia%C8%99i</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Timi%C8%99oara</loc>
+  <loc>https://skipthegame.live/Timi%C8%99oara</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Moskva</loc>
+  <loc>https://skipthegame.live/Moskva</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sankt-Peterburg</loc>
+  <loc>https://skipthegame.live/Sankt-Peterburg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Beograd</loc>
+  <loc>https://skipthegame.live/Beograd</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bratislava</loc>
+  <loc>https://skipthegame.live/Bratislava</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ko%C5%A1ice</loc>
+  <loc>https://skipthegame.live/Ko%C5%A1ice</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Alicante</loc>
+  <loc>https://skipthegame.live/Alicante</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Barcelona</loc>
+  <loc>https://skipthegame.live/Barcelona</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bilbao</loc>
+  <loc>https://skipthegame.live/Bilbao</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/C%C3%A1diz</loc>
+  <loc>https://skipthegame.live/C%C3%A1diz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Canarias</loc>
+  <loc>https://skipthegame.live/Canarias</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Coru%C3%B1a</loc>
+  <loc>https://skipthegame.live/Coru%C3%B1a</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Granada</loc>
+  <loc>https://skipthegame.live/Granada</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ibiza</loc>
+  <loc>https://skipthegame.live/Ibiza</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Madrid</loc>
+  <loc>https://skipthegame.live/Madrid</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/M%C3%A1laga</loc>
+  <loc>https://skipthegame.live/M%C3%A1laga</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mallorca</loc>
+  <loc>https://skipthegame.live/Mallorca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Murcia</loc>
+  <loc>https://skipthegame.live/Murcia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oviedo</loc>
+  <loc>https://skipthegame.live/Oviedo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Salamanca</loc>
+  <loc>https://skipthegame.live/Salamanca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Sebasti%C3%A1n</loc>
+  <loc>https://skipthegame.live/San%20Sebasti%C3%A1n</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sevilla</loc>
+  <loc>https://skipthegame.live/Sevilla</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Valencia</loc>
+  <loc>https://skipthegame.live/Valencia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Valladolid</loc>
+  <loc>https://skipthegame.live/Valladolid</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Zaragoza</loc>
+  <loc>https://skipthegame.live/Zaragoza</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/G%C3%B6teborg</loc>
+  <loc>https://skipthegame.live/G%C3%B6teborg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Helsingborg</loc>
+  <loc>https://skipthegame.live/Helsingborg</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/J%C3%B6nk%C3%B6ping</loc>
+  <loc>https://skipthegame.live/J%C3%B6nk%C3%B6ping</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Malm%C3%B6</loc>
+  <loc>https://skipthegame.live/Malm%C3%B6</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Norrk%C3%B6ping</loc>
+  <loc>https://skipthegame.live/Norrk%C3%B6ping</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/%C3%96rebro</loc>
+  <loc>https://skipthegame.live/%C3%96rebro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Stockholm</loc>
+  <loc>https://skipthegame.live/Stockholm</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ume%C3%A5</loc>
+  <loc>https://skipthegame.live/Ume%C3%A5</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Uppsala</loc>
+  <loc>https://skipthegame.live/Uppsala</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/V%C3%A4ster%C3%A5s</loc>
+  <loc>https://skipthegame.live/V%C3%A4ster%C3%A5s</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Basel</loc>
+  <loc>https://skipthegame.live/Basel</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bern</loc>
+  <loc>https://skipthegame.live/Bern</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Gen%C3%A8ve</loc>
+  <loc>https://skipthegame.live/Gen%C3%A8ve</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lausanne</loc>
+  <loc>https://skipthegame.live/Lausanne</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lugano</loc>
+  <loc>https://skipthegame.live/Lugano</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Z%C3%BCrich</loc>
+  <loc>https://skipthegame.live/Z%C3%BCrich</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dnipropetrovsk</loc>
+  <loc>https://skipthegame.live/Dnipropetrovsk</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Donetsk</loc>
+  <loc>https://skipthegame.live/Donetsk</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kharkiv</loc>
+  <loc>https://skipthegame.live/Kharkiv</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kyiv</loc>
+  <loc>https://skipthegame.live/Kyiv</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lviv</loc>
+  <loc>https://skipthegame.live/Lviv</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Zaporizhia</loc>
+  <loc>https://skipthegame.live/Zaporizhia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bath</loc>
+  <loc>https://skipthegame.live/Bath</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Belfast</loc>
+  <loc>https://skipthegame.live/Belfast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brighton</loc>
+  <loc>https://skipthegame.live/Brighton</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bristol</loc>
+  <loc>https://skipthegame.live/Bristol</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Devon</loc>
+  <loc>https://skipthegame.live/Devon</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/East%20Anglia</loc>
+  <loc>https://skipthegame.live/East%20Anglia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/East%20Midlands</loc>
+  <loc>https://skipthegame.live/East%20Midlands</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Edinburgh</loc>
+  <loc>https://skipthegame.live/Edinburgh</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Essex</loc>
+  <loc>https://skipthegame.live/Essex</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Glasgow</loc>
+  <loc>https://skipthegame.live/Glasgow</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hampshire</loc>
+  <loc>https://skipthegame.live/Hampshire</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Kent</loc>
+  <loc>https://skipthegame.live/Kent</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Leeds</loc>
+  <loc>https://skipthegame.live/Leeds</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Liverpool</loc>
+  <loc>https://skipthegame.live/Liverpool</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Manchester</loc>
+  <loc>https://skipthegame.live/Manchester</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Newcastle</loc>
+  <loc>https://skipthegame.live/Newcastle</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oxford</loc>
+  <loc>https://skipthegame.live/Oxford</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sheffield</loc>
+  <loc>https://skipthegame.live/Sheffield</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wales</loc>
+  <loc>https://skipthegame.live/Wales</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Adelaide</loc>
+  <loc>https://skipthegame.live/Adelaide</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brisbane</loc>
+  <loc>https://skipthegame.live/Brisbane</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cairns</loc>
+  <loc>https://skipthegame.live/Cairns</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Canberra</loc>
+  <loc>https://skipthegame.live/Canberra</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Darwin</loc>
+  <loc>https://skipthegame.live/Darwin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Gold%20Coast</loc>
+  <loc>https://skipthegame.live/Gold%20Coast</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hobart</loc>
+  <loc>https://skipthegame.live/Hobart</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Launceston</loc>
+  <loc>https://skipthegame.live/Launceston</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Melbourne</loc>
+  <loc>https://skipthegame.live/Melbourne</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Perth</loc>
+  <loc>https://skipthegame.live/Perth</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Sydney</loc>
+  <loc>https://skipthegame.live/Sydney</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Toowoomba</loc>
+  <loc>https://skipthegame.live/Toowoomba</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Townsville</loc>
+  <loc>https://skipthegame.live/Townsville</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wollongong</loc>
+  <loc>https://skipthegame.live/Wollongong</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Guam</loc>
+  <loc>https://skipthegame.live/Guam</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Auckland</loc>
+  <loc>https://skipthegame.live/Auckland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Christchurch</loc>
+  <loc>https://skipthegame.live/Christchurch</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dunedin</loc>
+  <loc>https://skipthegame.live/Dunedin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Invercargill</loc>
+  <loc>https://skipthegame.live/Invercargill</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Napier-Hastings</loc>
+  <loc>https://skipthegame.live/Napier-Hastings</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Nelson</loc>
+  <loc>https://skipthegame.live/Nelson</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Northland</loc>
+  <loc>https://skipthegame.live/Northland</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tauranga</loc>
+  <loc>https://skipthegame.live/Tauranga</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Wellington</loc>
+  <loc>https://skipthegame.live/Wellington</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Buenos%20Aires</loc>
+  <loc>https://skipthegame.live/Buenos%20Aires</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cordoba</loc>
+  <loc>https://skipthegame.live/Cordoba</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Laplata</loc>
+  <loc>https://skipthegame.live/Laplata</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mendoza</loc>
+  <loc>https://skipthegame.live/Mendoza</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rosario</loc>
+  <loc>https://skipthegame.live/Rosario</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Salta</loc>
+  <loc>https://skipthegame.live/Salta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/South%20Argentina</loc>
+  <loc>https://skipthegame.live/South%20Argentina</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tucuman</loc>
+  <loc>https://skipthegame.live/Tucuman</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Belize</loc>
+  <loc>https://skipthegame.live/Belize</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/La%20Paz</loc>
+  <loc>https://skipthegame.live/La%20Paz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bahia</loc>
+  <loc>https://skipthegame.live/Bahia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Belem</loc>
+  <loc>https://skipthegame.live/Belem</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Belo%20Horizonte</loc>
+  <loc>https://skipthegame.live/Belo%20Horizonte</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Brasilia</loc>
+  <loc>https://skipthegame.live/Brasilia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Curitiba</loc>
+  <loc>https://skipthegame.live/Curitiba</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Fortaleza</loc>
+  <loc>https://skipthegame.live/Fortaleza</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Goi%C3%A2nia</loc>
+  <loc>https://skipthegame.live/Goi%C3%A2nia</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Manaus</loc>
+  <loc>https://skipthegame.live/Manaus</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Porto%20Alegre</loc>
+  <loc>https://skipthegame.live/Porto%20Alegre</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Recife</loc>
+  <loc>https://skipthegame.live/Recife</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rio%20De%20Janeiro</loc>
+  <loc>https://skipthegame.live/Rio%20De%20Janeiro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/S%C3%A3o%20Paulo</loc>
+  <loc>https://skipthegame.live/S%C3%A3o%20Paulo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bahamas</loc>
+  <loc>https://skipthegame.live/Bahamas</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Dominican%20Republic</loc>
+  <loc>https://skipthegame.live/Dominican%20Republic</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Jamaica</loc>
+  <loc>https://skipthegame.live/Jamaica</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Other%20Caribbean</loc>
+  <loc>https://skipthegame.live/Other%20Caribbean</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Puerto%20Rico</loc>
+  <loc>https://skipthegame.live/Puerto%20Rico</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Virgin%20Islands</loc>
+  <loc>https://skipthegame.live/Virgin%20Islands</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Antofagasta</loc>
+  <loc>https://skipthegame.live/Antofagasta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chill%C3%A1n</loc>
+  <loc>https://skipthegame.live/Chill%C3%A1n</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Concepcion</loc>
+  <loc>https://skipthegame.live/Concepcion</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Iquique</loc>
+  <loc>https://skipthegame.live/Iquique</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/La%20Serena</loc>
+  <loc>https://skipthegame.live/La%20Serena</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Montt</loc>
+  <loc>https://skipthegame.live/Montt</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Rancagua</loc>
+  <loc>https://skipthegame.live/Rancagua</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santiago</loc>
+  <loc>https://skipthegame.live/Santiago</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Talca</loc>
+  <loc>https://skipthegame.live/Talca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Temuco</loc>
+  <loc>https://skipthegame.live/Temuco</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Valparaiso</loc>
+  <loc>https://skipthegame.live/Valparaiso</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Barranquilla</loc>
+  <loc>https://skipthegame.live/Barranquilla</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bogota</loc>
+  <loc>https://skipthegame.live/Bogota</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Bucaramanga</loc>
+  <loc>https://skipthegame.live/Bucaramanga</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cali</loc>
+  <loc>https://skipthegame.live/Cali</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cartagena</loc>
+  <loc>https://skipthegame.live/Cartagena</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cucuta</loc>
+  <loc>https://skipthegame.live/Cucuta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ibagu%C3%A9</loc>
+  <loc>https://skipthegame.live/Ibagu%C3%A9</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Medellin</loc>
+  <loc>https://skipthegame.live/Medellin</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Neiva</loc>
+  <loc>https://skipthegame.live/Neiva</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pasto</loc>
+  <loc>https://skipthegame.live/Pasto</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Pereira</loc>
+  <loc>https://skipthegame.live/Pereira</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santa%20Marta</loc>
+  <loc>https://skipthegame.live/Santa%20Marta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Costa%20Rica</loc>
+  <loc>https://skipthegame.live/Costa%20Rica</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ambato</loc>
+  <loc>https://skipthegame.live/Ambato</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cuenca</loc>
+  <loc>https://skipthegame.live/Cuenca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Esmeraldas</loc>
+  <loc>https://skipthegame.live/Esmeraldas</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Guayaquil</loc>
+  <loc>https://skipthegame.live/Guayaquil</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Machala</loc>
+  <loc>https://skipthegame.live/Machala</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Manta</loc>
+  <loc>https://skipthegame.live/Manta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Quito</loc>
+  <loc>https://skipthegame.live/Quito</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santo%20Domingo</loc>
+  <loc>https://skipthegame.live/Santo%20Domingo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Miguel</loc>
+  <loc>https://skipthegame.live/San%20Miguel</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Salvador</loc>
+  <loc>https://skipthegame.live/San%20Salvador</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Santa%20Ana</loc>
+  <loc>https://skipthegame.live/Santa%20Ana</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Guatemala</loc>
+  <loc>https://skipthegame.live/Guatemala</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Georgetown</loc>
+  <loc>https://skipthegame.live/Georgetown</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tegucigalpa</loc>
+  <loc>https://skipthegame.live/Tegucigalpa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Acapulco</loc>
+  <loc>https://skipthegame.live/Acapulco</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Baja%20California</loc>
+  <loc>https://skipthegame.live/Baja%20California</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chihuahua</loc>
+  <loc>https://skipthegame.live/Chihuahua</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ciudad%20Ju%C3%A1rez</loc>
+  <loc>https://skipthegame.live/Ciudad%20Ju%C3%A1rez</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Guadalajara</loc>
+  <loc>https://skipthegame.live/Guadalajara</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Guanajuato</loc>
+  <loc>https://skipthegame.live/Guanajuato</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hermosillo</loc>
+  <loc>https://skipthegame.live/Hermosillo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Hidalgo</loc>
+  <loc>https://skipthegame.live/Hidalgo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Mazatl%C3%A1n</loc>
+  <loc>https://skipthegame.live/Mazatl%C3%A1n</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Monterrey</loc>
+  <loc>https://skipthegame.live/Monterrey</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Oaxaca</loc>
+  <loc>https://skipthegame.live/Oaxaca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Puebla</loc>
+  <loc>https://skipthegame.live/Puebla</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Puerto%20Vallarta</loc>
+  <loc>https://skipthegame.live/Puerto%20Vallarta</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Quer%C3%A9taro</loc>
+  <loc>https://skipthegame.live/Quer%C3%A9taro</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/San%20Luis%20Potos%C3%AD</loc>
+  <loc>https://skipthegame.live/San%20Luis%20Potos%C3%AD</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Tijuana</loc>
+  <loc>https://skipthegame.live/Tijuana</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Toluca</loc>
+  <loc>https://skipthegame.live/Toluca</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Vera%20Cruz</loc>
+  <loc>https://skipthegame.live/Vera%20Cruz</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Yucat%C3%A1n</loc>
+  <loc>https://skipthegame.live/Yucat%C3%A1n</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Managua</loc>
+  <loc>https://skipthegame.live/Managua</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Ciudad%20De%20Panam%C3%A1</loc>
+  <loc>https://skipthegame.live/Ciudad%20De%20Panam%C3%A1</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Col%C3%B3n</loc>
+  <loc>https://skipthegame.live/Col%C3%B3n</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/David</loc>
+  <loc>https://skipthegame.live/David</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Asunci%C3%B3n</loc>
+  <loc>https://skipthegame.live/Asunci%C3%B3n</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Arequipa</loc>
+  <loc>https://skipthegame.live/Arequipa</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chiclayo</loc>
+  <loc>https://skipthegame.live/Chiclayo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Chimbote</loc>
+  <loc>https://skipthegame.live/Chimbote</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Cusco</loc>
+  <loc>https://skipthegame.live/Cusco</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Huancayo</loc>
+  <loc>https://skipthegame.live/Huancayo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Iquitos</loc>
+  <loc>https://skipthegame.live/Iquitos</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Lima</loc>
+  <loc>https://skipthegame.live/Lima</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Piura</loc>
+  <loc>https://skipthegame.live/Piura</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Trujillo</loc>
+  <loc>https://skipthegame.live/Trujillo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Paramaribo</loc>
+  <loc>https://skipthegame.live/Paramaribo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Montevideo</loc>
+  <loc>https://skipthegame.live/Montevideo</loc>
 </url>
 <url>
-  <loc>https://SKIPTHEGAMES.cam/Caracas</loc>
+  <loc>https://skipthegame.live/Caracas</loc>
 </url>
 </urlset>
 `;

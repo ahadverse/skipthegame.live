@@ -5,10 +5,10 @@ import Gallery from "@/component/gallery/gallery";
 import Header from "@/component/header/header";
 import List from "@/component/list/list";
 import OnlyTextList from "@/component/onlyTextList/OnlyTextList";
+import SeoHead from "@/component/SeoHead";
 import { Pagination } from "antd";
 import axios from "axios";
 import Cookies from "js-cookie";
-import Head from "next/head";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import React, { useEffect, useState } from "react";
@@ -144,20 +144,26 @@ const PostList = () => {
 
   return (
     <div className='bg-gray-200'>
-      <Head>
-        <title>{meta?.title}</title>
-        <link rel='icon' href='/logo.png' />
-        <meta name='title' content={`${meta?.title}`} />
-        <meta name='description' content={`${meta?.description}`} />
-        <meta name='viewport' content='width=device-width, initial-scale=1' />
-        <meta name='keywords' content={`${meta?.keywords}`} />
-        <link
-          name='canonical'
-          rel='canonical'
-          href={`${router?.asPath}`}
-        />{" "}
-        <meta name='robots' content='index,follow' />
-      </Head>
+      <SeoHead
+        title={meta?.title}
+        description={meta?.description}
+        keywords={meta?.keywords}
+        canonical={`/${router.query.post}`}
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "name": meta?.title,
+          "description": meta?.description,
+          "url": `${process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live"}/${router.query.post}`,
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live" },
+              { "@type": "ListItem", "position": 2, "name": router.query.post, "item": `${process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live"}/${router.query.post}` }
+            ]
+          }
+        }}
+      />
       <Header />
       <div>
         {links ? (

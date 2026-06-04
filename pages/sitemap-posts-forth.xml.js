@@ -1,47 +1,39 @@
-//pages/sitemap.xml.js
+//pages/sitemap-posts-forth.xml.js
 const EXTERNAL_DATA_URL =
   "https://skipthegame-live-backend.vercel.app/api/products/sitemap4";
 
-function generateSiteMap(posts) {
+function generateSiteMap(posts, siteUrl) {
   return `<?xml version="1.0" encoding="UTF-8"?>
-     <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-       <!--We manually set the two URLs we know already-->
-
-       ${posts
-
-         .map((id) => {
-           return `
-       <url>
-           <loc>${`https://SKIPTHEGAMES.cam/post/details/${id?.category}/${id?._id}`}</loc>
-       </url>
-       `;
-         })
-         .join("")}
-     </urlset>
-   `;
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  ${posts
+    .map((id) => {
+      return `
+  <url>
+    <loc>${siteUrl}/post/details/${id?.category}/${id?._id}</loc>
+    <lastmod>${new Date(id?.createdAt || Date.now()).toISOString().split("T")[0]}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>`;
+    })
+    .join("")}
+</urlset>`;
 }
 
-function SiteMap() {
-  // getServerSideProps will do the heavy lifting
-}
+function SiteMap() {}
 
 export async function getServerSideProps({ res }) {
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live";
   const request = await fetch(EXTERNAL_DATA_URL);
-
   const posts = await request.json();
   const news = posts.data;
 
-  // We generate the XML sitemap with the posts data
-  const sitemap = generateSiteMap(news);
+  const sitemap = generateSiteMap(news, siteUrl);
 
   res.setHeader("Content-Type", "text/xml");
-  // we send the XML to the browser
   res.write(sitemap);
   res.end();
 
-  return {
-    props: {},
-  };
+  return { props: {} };
 }
 
 export default SiteMap;

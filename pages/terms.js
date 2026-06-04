@@ -1,6 +1,6 @@
 import dynamic from "next/dynamic";
-import Head from "next/head";
 import React from "react";
+import SeoHead from "@/component/SeoHead";
 const Footer = dynamic(() => import("@/component/footer/footer"));
 const Header = dynamic(() => import("@/component/header/header"));
 
@@ -9,11 +9,11 @@ const Header = dynamic(() => import("@/component/header/header"));
 const Terms = () => {
   return (
     <div>
-      <Head>
-        <title>Terms</title>
-
-        <link rel="icon" href="/logo.png" />
-      </Head>
+      <SeoHead
+        title="Terms of Service — Skip The Games"
+        description="Read the Terms of Service for Skip The Games. By using our platform you agree to these terms."
+        canonical="/terms"
+      />
       <Header />
       <div className="w-11/12 m-auto pt-10 sm:w-5/6">
         <h1 className="text-xl font-bold sm:text-3xl text-white">Terms</h1>
