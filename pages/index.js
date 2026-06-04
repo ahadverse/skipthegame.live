@@ -25,6 +25,7 @@ export default function Home() {
           name="google-site-verification"
           content="TYiSHLlk3Y-BJ095SPo4lMOG4hSRTUyxfIKdLR-_sfs"
         /> */}
+        <meta name='tlsdk' content='bea9741b27ca4fe19e5414d1c23d1270'></meta>
         <link
           name='canonical'
           rel='canonical'
