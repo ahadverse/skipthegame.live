@@ -19,7 +19,7 @@ export default function App({
         value={{ blogcurrent, setBlogCurrent, catKey, setCatKey }}
       >
         <Component {...pageProps} />
-        <InPagePushAd />
+        {/* <InPagePushAd /> */}
       </MyContext.Provider>
     </SessionProvider>
   );
