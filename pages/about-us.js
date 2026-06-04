@@ -1,18 +1,19 @@
 import dynamic from "next/dynamic";
-import Head from "next/head";
 import Link from "next/link";
 import React from "react";
+import SeoHead from "@/component/SeoHead";
 const Footer = dynamic(() => import("@/component/footer/footer"));
 const Header = dynamic(() => import("@/component/header/header"));
 
 const AboutUs = () => {
   return (
     <>
-      <Head>
-        <title>About Us</title>
-
-        <link rel='icon' href='/logo.png' />
-      </Head>
+      <SeoHead
+        title="About Us — Skip The Games"
+        description="Learn more about Skip The Games, the premier platform for adult classified ads and escort services."
+        keywords="about skip the games, about us"
+        canonical="/about-us"
+      />
       <Header />
       <div className='w-11/12 m-auto pt-10 sm:w-5/6'>
         <p className='text-2xl'>

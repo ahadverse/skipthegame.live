@@ -1,4 +1,3 @@
-import Head from "next/head";
 import dynamic from "next/dynamic";
 const Footer = dynamic(() => import("@/component/footer/footer"));
 import styles from "../styles/moduleCss/home.module.css";
@@ -7,6 +6,7 @@ import Script from "next/script";
 import Link from "next/link";
 import ScrollToTop from "react-scroll-to-top";
 import Responsive from "@/component/responsive/responsive";
+import SeoHead from "@/component/SeoHead";
 
 const Index = dynamic(() => import("@/component/countries"));
 const Header2 = dynamic(() => import("@/component/header/header2"));
@@ -17,25 +17,26 @@ const inter = Inter({ subsets: ["vietnamese"] });
 export default function Home() {
   return (
     <>
-      <Head>
-        <title>SKIPTHEGAMES</title>
-        <meta name='description' content='' />
-        <meta name='viewport' content='width=device-width, initial-scale=1' />
-        {/* <meta
-          name="google-site-verification"
-          content="TYiSHLlk3Y-BJ095SPo4lMOG4hSRTUyxfIKdLR-_sfs"
-        /> */}
-        <meta name='tlsdk' content='bea9741b27ca4fe19e5414d1c23d1270'></meta>
-        <link
-          name='canonical'
-          rel='canonical'
-          href={`https://SKIPTHEGAMES.cam/`}
-        />{" "}
-        <meta name='title' content='' />
-        <meta name='keywords' content='' />
-        <link rel='icon' href='/favicon.ico' />
-        {/* <link rel="icon" href="/logo.png" /> */}
-      </Head>
+      <SeoHead
+        title="Skip The Games — Find Escorts & Adult Services Near You"
+        description="Skip The Games is a classified ads platform for adult services. Browse escorts, massage, and more in your city."
+        keywords="skip the games, escorts near me, adult classifieds, backpage alternative, female escorts, sugar babies"
+        canonical="/"
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Skip The Games",
+          "url": process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": `${process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live"}/{search_term_string}`
+            },
+            "query-input": "required name=search_term_string"
+          }
+        }}
+      />
 
       <main className={styles.main}>
         <Header2 />

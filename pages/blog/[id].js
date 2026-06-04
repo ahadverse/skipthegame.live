@@ -1,4 +1,3 @@
-import Head from "next/head";
 import React, { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 const Footer = dynamic(() => import("@/component/footer/footer"));
@@ -7,6 +6,7 @@ import style from "../../styles/moduleCss/blogDetails.module.css";
 import axios from "axios";
 import { useRouter } from "next/router";
 import Image from "next/image";
+import SeoHead from "@/component/SeoHead";
 
 const BlogDetails = () => {
   const router = useRouter();
@@ -56,12 +56,28 @@ const BlogDetails = () => {
 
   return (
     <div className='bg-gray-200'>
-      <Head>
-        <title>{blog?.title ? `${blog?.title}` : "loading"}</title>
-        <link rel='icon' href='/favicon.ico' />
-        <meta name='description' content={blog?.metaDesc} />
-        <meta name='keywords' content={blog?.metaKey} />
-      </Head>
+      <SeoHead
+        title={blog?.title || "Blog — Skip The Games"}
+        description={blog?.metaDesc || ""}
+        keywords={blog?.metaKey || ""}
+        canonical={`/blog/${id}`}
+        ogImage={blog?.image}
+        ogType="article"
+        jsonLd={blog ? {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": blog.title,
+          "description": blog.metaDesc,
+          "image": blog.image,
+          "datePublished": blog.createdAt,
+          "author": { "@type": "Organization", "name": "Skip The Games" },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Skip The Games",
+            "url": process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live"
+          }
+        } : undefined}
+      />
       <Header />
       {isloading ? (
         <img

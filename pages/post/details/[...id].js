@@ -1,5 +1,4 @@
 import axios from "axios";
-import Head from "next/head";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import React, { useState, useEffect } from "react";
@@ -7,6 +6,7 @@ import { Image } from "antd";
 import dynamic from "next/dynamic";
 const Footer = dynamic(() => import("@/component/footer/footer2"));
 import style from "../../../styles/moduleCss/postDetails.module.css";
+import SeoHead from "@/component/SeoHead";
 
 import { AiOutlineMail } from "react-icons/ai";
 import { BsTelephone } from "react-icons/bs";
@@ -58,10 +58,19 @@ const Details = () => {
 
   return (
     <div>
-      <Head>
-        <link rel='icon' href='/logo.png' />
-        <title>Post Details</title>
-      </Head>
+      <SeoHead
+        title={postDetails?.name ? `${postDetails.name} — Skip The Games` : "Post Details — Skip The Games"}
+        description={postDetails?.description ? postDetails.description.slice(0, 160) : "View post details on Skip The Games."}
+        canonical={id ? `/post/details/${id[0]}/${id[1]}` : "/"}
+        ogImage={postDetails?.imgOne}
+        jsonLd={postDetails ? {
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "name": postDetails.name,
+          "description": postDetails.description?.slice(0, 160),
+          "url": `${process.env.NEXT_PUBLIC_SITE_URL || "https://skipthegame.live"}/post/details/${id?.[0]}/${id?.[1]}`
+        } : undefined}
+      />
       <div className='drawer'>
         <input id='my-drawer' type='checkbox' className='drawer-toggle' />
         <div className='drawer-content'>

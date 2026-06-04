@@ -1,7 +1,7 @@
 import axios from "axios";
-import Head from "next/head";
 import Link from "next/link";
 import dynamic from "next/dynamic";
+import SeoHead from "@/component/SeoHead";
 import React, { useContext, useEffect, useState } from "react";
 const Footer = dynamic(() => import("@/component/footer/footer2"));
 const Header = dynamic(() => import("@/component/header/header"));
@@ -60,10 +60,12 @@ const Blogs = () => {
 
   return (
     <div className='bg-gray-100'>
-      <Head>
-        <link rel='icon' href='/logo.png' />
-        <title>Blogs</title>
-      </Head>
+      <SeoHead
+        title="Blog — Skip The Games"
+        description="Read the latest blog posts about escorts, adult services, dating tips, and more on Skip The Games."
+        keywords="skip the games blog, escorts blog, adult classifieds blog, dating tips"
+        canonical="/blogs"
+      />
       <Header />
       <div className='w-11/12 m-auto mt-10 sm:w-12/12'>
         <p className='text-xs  p-2 sm:text-base w-full bg-white block sm:hidden'>
