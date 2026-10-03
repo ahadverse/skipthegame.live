@@ -1,4 +1,5 @@
 import InPagePushAd from "@/component/InPagePushAd";
+import AdsterraNativeBanner from "@/component/AdsterraNativeBanner";
 import "@/styles/globals.css";
 import { SessionProvider } from "next-auth/react";
 import Script from "next/script";
@@ -19,6 +20,7 @@ export default function App({
         value={{ blogcurrent, setBlogCurrent, catKey, setCatKey }}
       >
         <Component {...pageProps} />
+        <AdsterraNativeBanner />
         {/* <InPagePushAd /> */}
       </MyContext.Provider>
     </SessionProvider>
