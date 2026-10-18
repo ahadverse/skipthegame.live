@@ -29,15 +29,6 @@ class WebDocument extends Document {
         <body>
           <Main />
           <NextScript />
-          {/* Adsterra: popunder + social bar */}
-          <Script
-            src='https://versatilesentiment.com/e5/22/84/e5228402e8c688e0a248da2c98e701f7.js'
-            strategy='afterInteractive'
-          />
-          <Script
-            src='https://versatilesentiment.com/20/b3/a5/20b3a594ea23c17735c1dff0541960eb.js'
-            strategy='afterInteractive'
-          />
         </body>
       </Html>
     );
